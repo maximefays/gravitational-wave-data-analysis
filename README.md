@@ -2,17 +2,19 @@
 
 An offline Agent Skill by Maxime Fays (ULiège) for designing and reviewing gravitational-wave analyses. Version 3.1 includes 18 workflows, 235 scientific concepts and a source-linked glossary. Use it to find a method, check its assumptions and trace a claim to the original paper.
 
-[Install the skill](#installation) · [Browse the scientific index](references/index.md)
+```sh
+npx skills add maximefays/gravitational-wave-data-analysis
+```
+
+[Installation options](#installation) · [Scientific index](references/index.md)
 
 ## Scientific coverage
 
-| Area | Questions the skill can help answer |
-|---|---|
-| Statistics and inference | How does estimating a noise covariance from finite data change a likelihood? When do priors, selection effects or a change of population alter a posterior? [Adaptive statistics](references/route-robust-statistics.md) · [Bayesian inference](references/route-bayesian-inference.md) |
-| Detection theory | Which likelihood ratio fits the signal and noise hypotheses? How do nuisance fitting, sky searches and repeated trials change the background used to assign significance? [Detection statistics](references/route-statistical-detection.md) · [Search thresholds](references/methodology/SIGNIFICANCE-THRESHOLDS.md) |
-| Signal processing | How do one-sided spectral normalization, tapering and whitening affect strain amplitudes and correlations between time–frequency pixels? Which waveform features survive the chosen resolution? [Strain conditioning](references/methodology/DETECTOR-CONDITIONING.md) · [Time–frequency methods](references/route-time-frequency.md) |
-| Machine learning | What does the training loss measure? How do segmentation, event ranking and posterior estimation behave when the signal population or detector noise changes? [Learning methods](references/route-machine-learning.md) · [Learned-search evaluation](references/methodology/ML-SEARCH.md) |
-| Professional GW methodology | Follow burst, compact-binary, continuous-wave and stochastic-background analyses from data selection to a reported result. The workflows cover vetoes, time slides, injection recovery, parameter estimation and uncertainty reporting. [Workflow guide](references/methodology/index.md) · [Reporting guide](references/methodology/REPORTING.md) |
+- **Statistics and inference** — Likelihoods with [estimated noise covariance](references/BAYES-COVPRED-001.md), [trials factors](references/STAT-TRIALS-001.md) and [event parameter estimation](references/methodology/PE-EVENT.md).
+- **Detection theory** — [Matched filtering](references/STAT-MATCH-001.md), [coherent network projection](references/NET-PROJ-001.md) and [null streams](references/NET-NULL-001.md).
+- **Signal processing** — [One-sided PSD normalization](references/DSP-PSD-001.md), [whitening](references/DSP-WHITEN-001.md) and [window-induced bin correlations](references/DSP-WINDOW-001.md).
+- **Machine learning** — [Spectrogram segmentation](references/ML-SEGMENT-001.md), [event ranking at fixed false-alarm rate](references/methodology/ML-SEARCH.md) and [simulation-based calibration](references/ML-SBC-001.md).
+- **GW methodology** — Burst, compact-binary, continuous-wave and stochastic-background [search workflows](references/methodology/index.md), with procedures for [time slides](references/methodology/SIGNIFICANCE-SLIDES.md) and [injection recovery](references/methodology/INJECTIONS-RECOVERY.md).
 
 ## Research examples
 
@@ -28,13 +30,7 @@ An offline Agent Skill by Maxime Fays (ULiège) for designing and reviewing grav
 
 ### Codex, Claude Code and GitHub Copilot
 
-With Node.js 22.20 or newer, run this from your project directory:
-
-```sh
-npx skills add maximefays/gravitational-wave-data-analysis
-```
-
-Choose your agent when prompted. Add `-g` to install across projects. The command installs directly from GitHub and works even before the skill appears in skills.sh search. [CLI options](https://github.com/vercel-labs/skills#install-a-skill) · [How skills.sh indexes installations](https://www.skills.sh/docs/faq)
+Run the install command at the top of this page from your project directory with Node.js 22.20 or newer. Choose your agent when prompted. Add `-g` to install across projects. The command installs directly from GitHub and works even before the skill appears in skills.sh search. [CLI options](https://github.com/vercel-labs/skills#install-a-skill) · [How skills.sh indexes installations](https://www.skills.sh/docs/faq)
 
 **Already in Codex?** You can also paste this into a conversation to install the tagged release:
 
