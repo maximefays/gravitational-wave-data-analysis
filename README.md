@@ -1,54 +1,61 @@
 # Gravitational-wave data analysis
 
-An offline Agent Skill for gravitational-wave analysis and research by Maxime Fays (ULiège). Version 3.1 includes 18 analysis workflows, 235 scientific concepts and a source-linked glossary.
+An offline Agent Skill by Maxime Fays (ULiège) for designing and reviewing gravitational-wave analyses. Version 3.1 includes 18 workflows, 235 scientific concepts and a source-linked glossary. Use it to find a method, check its assumptions and trace a claim to the original paper.
 
 ## Installation
 
-**For Codex, Claude Code, or GitHub Copilot**, run this in your project directory with Node.js 22.20 or newer:
+### Codex, Claude Code and GitHub Copilot
+
+With Node.js 22.20 or newer, run this from your project directory:
 
 ```sh
 npx skills add maximefays/gravitational-wave-data-analysis
 ```
 
-Choose your coding agent when prompted. The default install applies to the current project. Add `-g` to use the skill across projects, or `-a claude-code` to target a specific agent. [Skills CLI installation options](https://github.com/vercel-labs/skills#install-a-skill)
+Choose your agent when prompted. Add `-g` to install across projects. The command installs directly from GitHub and works even before the skill appears in skills.sh search. [CLI options](https://github.com/vercel-labs/skills#install-a-skill) · [How skills.sh indexes installations](https://www.skills.sh/docs/faq)
 
-**For ChatGPT or Claude on the web**, download the [v3.1 skill ZIP](https://github.com/maximefays/gravitational-wave-data-analysis/releases/download/v3.1/gravitational-wave-data-analysis.zip) and follow the upload steps below.
+**Already in Codex?** You can also paste this into a conversation to install the tagged release:
 
-### Codex
+> $skill-installer Install gravitational-wave-data-analysis from the root of https://github.com/maximefays/gravitational-wave-data-analysis at tag v3.1, using the repository name as the skill name.
 
-You can also install the tagged release directly from a Codex conversation. Paste this prompt:
+<details>
+<summary>Manual installation directories</summary>
 
-> $skill-installer Install the skill from https://github.com/maximefays/gravitational-wave-data-analysis at tag v3.1. The skill is at the repository root. Use gravitational-wave-data-analysis as its installed name.
+Copy the entire extracted `gravitational-wave-data-analysis` folder into one of these directories. Project paths are relative to the repository root.
 
-In Codex, type `$gravitational-wave-data-analysis` followed by your question. If the skill does not appear in the selector, restart Codex. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills)
+| Agent | Project | Personal |
+|---|---|---|
+| Codex | `.agents/skills/` | `~/.agents/skills/` |
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` |
+| GitHub Copilot in VS Code | `.github/skills/` | `~/.copilot/skills/` |
 
-### ChatGPT
+</details>
 
-In a workspace with Skills enabled, open **Plugins → Skills → Add → Upload from your computer** and select the release ZIP. Once the upload scan completes, check that the skill is available and ask the example question below. Availability depends on your plan, workspace settings and role. [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+### ChatGPT and Claude on the web
 
-If your account has file uploads but no Skills tab, you can still use the material in one conversation. Extract the ZIP and attach `SKILL.md` together with the workflow for your question, such as `references/methodology/BURST-LONG.md`. Ask ChatGPT to use those files in its answer. [ChatGPT file uploads](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt)
+Download the packaged [v3.1 skill ZIP](https://github.com/maximefays/gravitational-wave-data-analysis/releases/download/v3.1/gravitational-wave-data-analysis.zip) and keep it zipped for upload.
 
-### Claude
+| App | Where to upload |
+|---|---|
+| ChatGPT | In an eligible workspace, open **Plugins → Skills → Add → Upload from your computer**. Wait for the upload scan to finish. [ChatGPT skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
+| Claude | Open **Plugins → Add → Upload plugin**. In the **Customize** layout, use **Customize → Skills → + → Create skill → Upload a skill**. Check your code execution and file creation settings if upload is unavailable. [Claude skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
 
-In Claude’s sidebar, open **Plugins → Add → Upload plugin** and choose the release ZIP. If your sidebar shows **Customize**, use **Customize → Skills → + → Create skill → Upload a skill**. Enable the skill if prompted. If the upload option is missing, check that code execution and file creation are enabled for your account or workspace. [Using skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+If ChatGPT only offers chat attachments, extract the ZIP and attach `SKILL.md` and the relevant workflow to a conversation. [ChatGPT file uploads](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt)
 
-### Claude Code and GitHub Copilot in VS Code
+## Confirm the skill is available
 
-After using the install command above, invoke the skill as shown below. For a manual install, extract the ZIP and copy the whole `gravitational-wave-data-analysis` folder into the personal or project directory for your agent.
-
-| Agent | Personal directory | Project directory | How to use it |
-|---|---|---|---|
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` | Type `/gravitational-wave-data-analysis` followed by your question. [Claude Code skills](https://code.claude.com/docs/en/skills) |
-| GitHub Copilot in VS Code | `~/.copilot/skills/` | `.github/skills/` | Open Copilot Chat and ask it to use the skill for your question. [VS Code Agent Skills](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) |
-
-## Try it
+In Codex, type `$gravitational-wave-data-analysis` and select the skill when it appears. In Claude Code, use `/gravitational-wave-data-analysis`. In Copilot Chat, ChatGPT or Claude, ask for the skill by name. [Codex skills](https://learn.chatgpt.com/docs/build-skills) · [Claude Code skills](https://code.claude.com/docs/en/skills) · [VS Code skills](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference)
 
 > Use the gravitational-wave data analysis skill to explain how to measure long-duration burst sensitivity at a 50-year iFAR. Identify the workflow and cite its sources.
 
-For this question, look for the [long-duration burst workflow](references/methodology/BURST-LONG.md). You can also find it directly with Python 3 from the extracted skill folder:
+Look for the [BURST-LONG workflow](references/methodology/BURST-LONG.md) in the answer. To check the files directly, run this from the installed or extracted skill folder. The first result should be `BURST-LONG`.
 
 ```sh
-python3 scripts/lookup.py workflow "long-duration burst sensitivity at 50-year iFAR" --limit 2
+python3 scripts/lookup.py workflow "long-duration burst sensitivity at 50-year iFAR" --limit 1
 ```
 
-See the [skill instructions](SKILL.md) for retrieval and scientific reasoning guidance. Cite the release and the original scientific sources when they inform a publication. [Attribution and collaboration](ATTRIBUTION.md) · [Citation metadata](CITATION.cff)
+If Codex does not list the skill after a project install, open Codex in that project and restart it if needed.
+
+## Citation
+
+When the skill informs a publication, cite the release and the original scientific sources. [Scientific instructions](SKILL.md) · [Attribution and collaboration](ATTRIBUTION.md) · [Citation metadata](CITATION.cff)
