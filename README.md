@@ -10,11 +10,20 @@ npx skills add maximefays/gravitational-wave-data-analysis
 
 ## Scientific coverage
 
-- **Statistics and inference** — Likelihoods with [estimated noise covariance](references/BAYES-COVPRED-001.md), [trials factors](references/STAT-TRIALS-001.md) and [event parameter estimation](references/methodology/PE-EVENT.md).
-- **Detection theory** — [Matched filtering](references/STAT-MATCH-001.md), [coherent network projection](references/NET-PROJ-001.md) and [null streams](references/NET-NULL-001.md).
-- **Signal processing** — [One-sided PSD normalization](references/DSP-PSD-001.md), [whitening](references/DSP-WHITEN-001.md) and [window-induced bin correlations](references/DSP-WINDOW-001.md).
-- **Machine learning** — [Spectrogram segmentation](references/ML-SEGMENT-001.md), [event ranking at fixed false-alarm rate](references/methodology/ML-SEARCH.md) and [simulation-based calibration](references/ML-SBC-001.md).
-- **GW methodology** — Burst, compact-binary, continuous-wave and stochastic-background [search workflows](references/methodology/index.md), with procedures for [time slides](references/methodology/SIGNIFICANCE-SLIDES.md) and [injection recovery](references/methodology/INJECTIONS-RECOVERY.md).
+The library draws on 161 publications. Its 235 concept entries include derivations, assumptions and source locations. Alongside them are 275 relationships that state when one result applies to another, and 31 worked failure cases. [Sources](references/sources.md) · [Relationships](references/relationships.jsonl) · [Failure cases](references/failures.md)
+
+| Area | Selected topics in the release |
+|---|---|
+| [Detection theory](references/route-statistical-detection.md) and [Bayesian inference](references/route-bayesian-inference.md) | Matched and adaptive subspace tests, extreme-value tails and trials factors, signal-versus-glitch Bayes factors, population selection. |
+| [Robust statistics](references/route-robust-statistics.md) and [random matrices](references/route-random-matrices.md) | Heavy-tailed noise, finite-sample covariance and precision estimates, eigenvalue shrinkage, covariance spikes and subspace uncertainty. |
+| [Information theory](references/route-information-theory.md) and [inverse problems](references/route-inverse-problems.md) | Identifiability bounds, information lost to compression, sparse waveform recovery, low-rank separation and regularization. |
+| [Signal processing](references/route-time-frequency.md) and [burst searches](references/route-burst-searches.md) | PSD normalization and whitening, redundant time–frequency frames, ridge and chirplet tracking, excess-power clustering and coherent burst ranking. |
+| [Source physics](references/route-physical-foundations.md) and [detector networks](references/route-network-analysis.md) | Inspiral chirp mass, template mismatch, antenna response, sky localization, polarization reconstruction and null streams. |
+| [Detector noise](references/route-detector-noise.md) and [future detectors](references/route-future-detectors.md) | Witness subtraction, seismic array design, Newtonian noise, Einstein Telescope null channels and overlapping LISA sources. |
+| [Machine learning](references/route-machine-learning.md) | Spectrogram segmentation, equivariant networks, diffusion reconstruction, neural posterior flows, calibration under population shift. |
+| [GW analysis workflows](references/methodology/index.md) | Burst, compact-binary, continuous-wave and stochastic-background searches, GRB triggers, electromagnetic follow-up, time slides, injection recovery and rate limits. |
+
+The [cross-disciplinary syntheses](references/route-synthesis.md) connect methods across these areas. The [validation guide](references/route-scientific-validation.md) and [study records](references/experiments.md) show which claims have analytical, simulation or detector-data support.
 
 ## Research examples
 
