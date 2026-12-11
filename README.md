@@ -2,6 +2,28 @@
 
 An offline Agent Skill by Maxime Fays (ULiège) for designing and reviewing gravitational-wave analyses. Version 3.1 includes 18 workflows, 235 scientific concepts and a source-linked glossary. Use it to find a method, check its assumptions and trace a claim to the original paper.
 
+[Install the skill](#installation) · [Browse the scientific index](references/index.md)
+
+## Scientific coverage
+
+| Area | Questions the skill can help answer |
+|---|---|
+| Statistics and inference | How does estimating a noise covariance from finite data change a likelihood? When do priors, selection effects or a change of population alter a posterior? [Adaptive statistics](references/route-robust-statistics.md) · [Bayesian inference](references/route-bayesian-inference.md) |
+| Detection theory | Which likelihood ratio fits the signal and noise hypotheses? How do nuisance fitting, sky searches and repeated trials change the background used to assign significance? [Detection statistics](references/route-statistical-detection.md) · [Search thresholds](references/methodology/SIGNIFICANCE-THRESHOLDS.md) |
+| Signal processing | How do one-sided spectral normalization, tapering and whitening affect strain amplitudes and correlations between time–frequency pixels? Which waveform features survive the chosen resolution? [Strain conditioning](references/methodology/DETECTOR-CONDITIONING.md) · [Time–frequency methods](references/route-time-frequency.md) |
+| Machine learning | What does the training loss measure? How do segmentation, event ranking and posterior estimation behave when the signal population or detector noise changes? [Learning methods](references/route-machine-learning.md) · [Learned-search evaluation](references/methodology/ML-SEARCH.md) |
+| Professional GW methodology | Follow burst, compact-binary, continuous-wave and stochastic-background analyses from data selection to a reported result. The workflows cover vetoes, time slides, injection recovery, parameter estimation and uncertainty reporting. [Workflow guide](references/methodology/index.md) · [Reporting guide](references/methodology/REPORTING.md) |
+
+## Research examples
+
+**Can a glitch in just one detector pass a two-detector coherence test?** At a fixed sky position and frequency, two free polarization amplitudes can fit any pair of detector values if the response matrix is invertible. Even a glitch with zero amplitude at the second site then leaves zero null energy. The worked example gives the response matrix and shows how a waveform constraint shared across frequency bins can restore a consistency test. [Two-detector derivation](references/NET-RANK-001.md) · [Single-site glitch counterexample](references/FAIL-NET-RANK-001.md)
+
+**Would ten times as many time slides shrink the background error bar by a factor of √10?** Each shift reuses the same single-detector triggers. In the independent-bin coincidence model studied by Wąs et al., even averaging over every distinct shift leaves uncertainty from fluctuations in the original trigger counts. The derivation identifies the variance term that survives and the assumptions to revisit for clustered events. [Variance derivation and paper equations](references/BURST-SLIDES-001.md) · [Time-slide workflow](references/methodology/SIGNIFICANCE-SLIDES.md)
+
+**My spectrogram masks have better Dice scores. Would the search detect weaker bursts?** In Boudart’s Pyxel analysis, a trigger sharing at least five pixels with an injection counted as a match. Recovery also required its event score to cross the threshold set at one false alarm per 50 years. To compare two masks, freeze each event pipeline, calibrate both to the same false-alarm rate, and compare recovery on the same injections as a function of strain. [Pyxel case study and thesis locators](references/methodology/ML-SEARCH.md) · [Injection recovery](references/methodology/INJECTIONS-RECOVERY.md)
+
+**Could a quieter strain channel also erase part of a signal?** In a bundled synthetic subtraction study, adding a modulation term reduced the held-out mean squared residual from 0.741 to 0.090 in normalized units. When the witness channel also contained a copy of the injected sinusoid at 20% amplitude, the frozen filter retained only 64% of the signal amplitude. Comparing the cleaned records with and without the injection exposed a loss invisible in the noise-only score. [Study and configuration](references/VAL-INSTRUMENT-ML-001.md) · [Witness-subtraction workflow](references/methodology/NOISE-SUBTRACTION.md)
+
 ## Installation
 
 ### Codex, Claude Code and GitHub Copilot
