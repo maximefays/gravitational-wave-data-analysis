@@ -1,0 +1,21 @@
+# When coherent excess power and sparse burst evidence reverse an event ranking
+
+A coherent excess-power search fits all components in its selected signal space. A Bayesian wavelet search assigns prior mass to subsets of morphologies, integrates their parameters, and can compare a coherent event with an instrumental alternative. To locate where event ranks diverge, first fix the sky, tile, response and whitening. Let z=(z₁,…,zₘ) be independent unit-variance **real** coordinates obtained by projecting the data onto m orthonormal coherent waveforms. The complement is independent noise with identical density in the hypotheses considered first. Maximizing over unrestricted coherent amplitudes gives 2 log Λ=E=Σzⱼ². Noise-only E∼χ²ₘ for this fixed real selection. A complex bin would contribute two real components after the appropriate quadrature conversion. [Anderson et al., excess-power statistic](https://arxiv.org/abs/gr-qc/0008066) · [Lee et al., wavelet hypotheses, §III](https://arxiv.org/abs/2102.10816v1)
+
+## Integrate a morphology prior
+
+For a fixed isotropic Gaussian prior N(0,vIₘ) on all waveform amplitudes, convolution gives a predictive covariance (1+v)Iₘ. The signal/noise Bayes factor is (1+v)^(−m/2) exp[vE/(2(1+v))]. At fixed m and v>0 it yields the same ranking as excess power. This equivalence depends on radial symmetry, known covariance and common nuisance treatment. A sparse alternative instead chooses a single waveform j uniformly and draws its signed amplitude from N(0,v). Conditioning on j leaves the other coordinates unchanged. Integrating gives
+
+B_sparse/N=(1+v)^(−1/2) m⁻¹ Σⱼ exp[v zⱼ²/(2(1+v))].
+
+At equal E, spreading the power equally minimizes this sum by convexity, while concentration in one coordinate increases it. This specifies the morphological information retained in the coherent coordinates and subsequently discarded by reducing them to total energy. At v small, the leading term depends only on E; the first directional differences enter at order v² through Σzⱼ⁴. Candidate generation is held fixed across the comparisons.
+
+## Two exact event rankings
+
+Take m=2, v=1. Candidate A=(√5,√5) has E=10; candidate B=(3,0) has E=9. Dividing out the common 1/√2, the sparse factors are exp(5/4) for A and [exp(9/4)+1]/2 for B. Because exp(9/4)>2exp(5/4), B ranks higher. Both candidates lie completely in the coherent subspace. Neither has a nonzero null-stream residual. Taking an independent isotropic Gaussian glitch in *all* whitened observation coordinates with additional variance w>0 introduces the denominator B_G/N=(1+w)^(−n/2)exp[w‖x‖²/(2(1+w))] for n ambient real coordinates. For the two candidates choose identical zero complementary coordinates, hence ‖x_A‖²−‖x_B‖²=1. Dividing the sparse factors by the glitch factors strengthens the preference for B because the denominator is larger for A. This is a normalized, full-rank illustrative glitch law. A detector-specific, multiwavelet glitch population has its own predictive density. [Lee et al., §§III–IV](https://arxiv.org/abs/2102.10816v1)
+
+## Which comparisons survive a change of search?
+
+Known covariance and fixed templates permit the exact counterexample. An empirical cWB trigger, a cluster selected on excess power and a sky-maximized event have distinct selection laws. A trans-dimensional evidence additionally mixes over supports, count, polarization, signal strength, PSD and independent glitches. Its prior need not privilege the same concentration pattern as the one-atom model. A population spread over both coordinates can favor excess power at a particular operating point; this example demonstrates an ordering difference, not greater power. Compare efficiencies at the same measured false-alarm probability or rate, identifying the gate, analyzed injections, detector state and trigger exposure. A research question is whether replacing a fully isotropic amplitude prior by a calibrated mixture over sparse and dense morphology can improve the lowest population-specific power under plausible changes in the glitch mix. Such a claim requires independent background and a prespecified objective. [Lee et al., O3a Figs. 3–5](https://arxiv.org/abs/2403.16837v1)
+
+Related entries are BURST-POWER-001, BAYES-ATOMVOLUME-001, BURST-MIXEDNULL-001, BURST-TRIGGERROC-001 and BAYES-DIMENSION-001.

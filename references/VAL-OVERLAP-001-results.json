@@ -1,0 +1,229 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "checks": {
+        "injection_crossings": true,
+        "injection_nested_fit": true,
+        "iterative_contraction": true,
+        "noise_mean": true,
+        "noise_variance": true,
+        "noiseless_joint_reconstruction": true,
+        "null_crossings": true,
+        "null_nested_fit": true,
+        "omitted_source_bias": true
+      },
+      "conditional_second_source": {
+        "injection": {
+          "crossings": 40012,
+          "exact_95": [
+            0.663078945656468,
+            0.6706382421332786
+          ],
+          "measured": 0.6668666666666667,
+          "passed": true,
+          "predicted": 0.664279347305921,
+          "trials": 60000
+        },
+        "null": {
+          "crossings": 637,
+          "exact_95": [
+            0.009812005039010314,
+            0.011469174417987374
+          ],
+          "measured": 0.010616666666666667,
+          "passed": true,
+          "predicted": 0.01,
+          "trials": 60000
+        }
+      },
+      "estimated_means": [
+        2.000598886493031,
+        3.0062274697800886
+      ],
+      "estimated_variances": [
+        0.9979730792433961,
+        1.0000770071903686
+      ],
+      "iterative_second_error_ratio": 0.0,
+      "noiseless_isolated_first": 2.0,
+      "noiseless_iterative_amplitudes": [
+        2.0,
+        3.0
+      ],
+      "noiseless_joint_amplitudes": [
+        2.0,
+        3.0
+      ],
+      "overlap": 0.0,
+      "predicted_amplitude_variance": 1.0,
+      "rank": 2
+    },
+    {
+      "checks": {
+        "injection_crossings": true,
+        "injection_nested_fit": true,
+        "iterative_contraction": true,
+        "noise_mean": true,
+        "noise_variance": true,
+        "noiseless_joint_reconstruction": true,
+        "null_crossings": true,
+        "null_nested_fit": true,
+        "omitted_source_bias": true
+      },
+      "conditional_second_source": {
+        "injection": {
+          "crossings": 12990,
+          "exact_95": [
+            0.21320994079009778,
+            0.21981750141527331
+          ],
+          "measured": 0.2165,
+          "passed": true,
+          "predicted": 0.2189309382580627,
+          "trials": 60000
+        },
+        "null": {
+          "crossings": 619,
+          "exact_95": [
+            0.0095235677967292,
+            0.01115764998181187
+          ],
+          "measured": 0.010316666666666667,
+          "passed": true,
+          "predicted": 0.01,
+          "trials": 60000
+        }
+      },
+      "estimated_means": [
+        2.0029859655601157,
+        2.9924325190379046
+      ],
+      "estimated_variances": [
+        2.753574744922341,
+        2.7561213351017764
+      ],
+      "iterative_second_error_ratio": 0.028147497671065686,
+      "noiseless_isolated_first": 4.4,
+      "noiseless_iterative_amplitudes": [
+        2.1055531162664964,
+        2.915557506986803
+      ],
+      "noiseless_joint_amplitudes": [
+        1.9999999999999991,
+        2.9999999999999987
+      ],
+      "overlap": 0.8,
+      "predicted_amplitude_variance": 2.7777777777777777,
+      "rank": 2
+    },
+    {
+      "checks": {
+        "injection_crossings": true,
+        "injection_nested_fit": true,
+        "iterative_contraction": true,
+        "noise_mean": true,
+        "noise_variance": true,
+        "noiseless_joint_reconstruction": true,
+        "null_crossings": true,
+        "null_nested_fit": true,
+        "omitted_source_bias": true
+      },
+      "conditional_second_source": {
+        "injection": {
+          "crossings": 1016,
+          "exact_95": [
+            0.015916045500372625,
+            0.017997721826313037
+          ],
+          "measured": 0.016933333333333335,
+          "passed": true,
+          "predicted": 0.017028190632170044,
+          "trials": 60000
+        },
+        "null": {
+          "crossings": 569,
+          "exact_95": [
+            0.008723294114319593,
+            0.01029136570740236
+          ],
+          "measured": 0.009483333333333333,
+          "passed": true,
+          "predicted": 0.01,
+          "trials": 60000
+        }
+      },
+      "estimated_means": [
+        2.0096360208961315,
+        2.9937181443780982
+      ],
+      "estimated_variances": [
+        50.16879459837467,
+        50.181607741233805
+      ],
+      "iterative_second_error_ratio": 0.8514577710948755,
+      "noiseless_isolated_first": 4.97,
+      "noiseless_iterative_amplitudes": [
+        4.580175063923865,
+        0.4456266867153734
+      ],
+      "noiseless_joint_amplitudes": [
+        1.9999999999999987,
+        3.0000000000000004
+      ],
+      "overlap": 0.99,
+      "predicted_amplitude_variance": 50.25125628140699,
+      "rank": 2
+    },
+    {
+      "checks": {
+        "collinear_combination_only": true,
+        "iterative_contraction": true,
+        "noiseless_joint_reconstruction": true,
+        "omitted_source_bias": true
+      },
+      "iterative_second_error_ratio": 1.0,
+      "noiseless_isolated_first": 5.0,
+      "noiseless_iterative_amplitudes": [
+        5.0,
+        0.0
+      ],
+      "noiseless_joint_amplitudes": [
+        2.499999999999999,
+        2.499999999999999
+      ],
+      "overlap": 1.0,
+      "rank": 1
+    }
+  ],
+  "config": {
+    "amplitudes": [
+      2.0,
+      3.0
+    ],
+    "deterministic_atol": 1e-10,
+    "iterative_sweeps": 8,
+    "mc_sigma": 5.0,
+    "overlaps": [
+      0.0,
+      0.8,
+      0.99,
+      1.0
+    ],
+    "rank_rtol": 1e-12,
+    "seed": 2026121108,
+    "target_false_alarm": 0.01,
+    "trials_per_overlap": 60000
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1"
+  },
+  "inputs_sha256": {
+    "VAL-OVERLAP-001.json": "71f096e5ea80a57baa770b0101534af75ef6ef74c54f80032c529f8c39d4f242",
+    "VAL-OVERLAP-001.py": "ceb4999de962a03e64250a3d420bb1562a5d08d621c1d0cfefa122101a9bdee9"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "design": "One fixed interior positive-frequency bin, two detectors, known spectrum, one free common complex amplitude.",
+  "delta_f_hz": 0.25,
+  "one_sided_spectrum_real": [[0.5, 0.0], [0.0, 0.5]],
+  "one_sided_spectrum_imag": [[0.0, 0.25], [-0.25, 0.0]],
+  "real_oracle_quadrature_coupling": 0.5,
+  "data_real": [1.0, 0.0],
+  "data_imag": [0.0, 1.0],
+  "response": [1.0, 1.0],
+  "absolute_tolerance": 1e-12,
+  "minimum_wrong_orientation_error": 1.0,
+  "seed": null,
+  "sampling": "Deterministic, zero draws. No search, training, or false-alarm calibration."
+}

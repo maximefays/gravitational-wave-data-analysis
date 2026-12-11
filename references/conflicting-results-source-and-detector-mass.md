@@ -1,0 +1,5 @@
+# Redshift example in Sathyaprakash and Schutz
+
+In the v1 discussion of recovering a compact binary at cosmological redshift, the worked z=2 mass conversion on manuscript p. 106 runs opposite to the surrounding prescription. At a fixed cosmological redshift, f_obs=f_src/(1+z) and dt_obs=(1+z)dt_src imply df_obs/dt_obs=(df_src/dt_src)/(1+z)². Substituting these into the leading circular-inspiral chirp law gives a measured chirp-mass coefficient proportional to [(1+z) M_source]^(5/3). Thus an inferred detector-frame mass corresponds to one third as much source-frame mass at z=2. Absolute masses and luminosity distance also depend on the assumed source model, orientation and cosmology.
+
+The analytical check and inspection of this example are scoped to arXiv v1. The source's preceding waveform prescription uses the usual redshifted mass. This check alone establishes no error in an observing-run pipeline, catalog inference or subsequently rendered edition. See CBC-SIREN-001 for the transfer to distance–inclination inference. [Sathyaprakash and Schutz, v1, p. 106](https://arxiv.org/pdf/0903.0338v1)

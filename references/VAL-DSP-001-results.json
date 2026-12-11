@@ -1,0 +1,88 @@
+{
+  "all_passed": true,
+  "checks": {
+    "n127_hann_adjacent_cross_real": {
+      "expected": -0.6666666666666666,
+      "mean": -0.6688655843647415,
+      "passed": true,
+      "standard_error": 0.013628397757750762
+    },
+    "n127_relative_psd_k0": {
+      "expected": 1.0,
+      "mean": 1.0011762369222117,
+      "passed": true,
+      "standard_error": 0.021443413008639063
+    },
+    "n127_relative_psd_k12": {
+      "expected": 1.0,
+      "mean": 0.9788233079277961,
+      "passed": true,
+      "standard_error": 0.015544580854969705
+    },
+    "n127_relative_psd_k63": {
+      "expected": 1.0,
+      "mean": 0.9998414199323138,
+      "passed": true,
+      "standard_error": 0.01600258490513427
+    },
+    "n127_whitened_lag_one": {
+      "expected": 0.0,
+      "mean": 0.0003444332331033179,
+      "passed": true,
+      "standard_error": 0.0013747656984768148
+    },
+    "n127_whitened_mean_square": {
+      "expected": 1.0,
+      "mean": 1.0008763455074035,
+      "passed": true,
+      "standard_error": 0.001976786260315959
+    },
+    "n128_hann_adjacent_cross_real": {
+      "expected": -0.6666666666666666,
+      "mean": -0.6658970479901505,
+      "passed": true,
+      "standard_error": 0.012990346182914354
+    },
+    "n128_relative_psd_k0": {
+      "expected": 1.0,
+      "mean": 0.9839961177701945,
+      "passed": true,
+      "standard_error": 0.022070567746818426
+    },
+    "n128_relative_psd_k12": {
+      "expected": 1.0,
+      "mean": 0.9781995450757517,
+      "passed": true,
+      "standard_error": 0.014945504145532307
+    },
+    "n128_relative_psd_k64": {
+      "expected": 1.0,
+      "mean": 1.0000392305471064,
+      "passed": true,
+      "standard_error": 0.02140441942491612
+    },
+    "n128_whitened_lag_one": {
+      "expected": 0.0,
+      "mean": 0.00011356597625838797,
+      "passed": true,
+      "standard_error": 0.0013653154489904618
+    },
+    "n128_whitened_mean_square": {
+      "expected": 1.0,
+      "mean": 1.0014838969582547,
+      "passed": true,
+      "standard_error": 0.0019593553438258665
+    }
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "sha256": {
+      "VAL-DSP-001.json": "f14c262dfe414a5d195fb33d701010bb1b2e5b7e8bd0bb0dd88170e93ec6c2aa",
+      "check_spectral.py": "6e1ba3c840fb7900c62eb957bc5278b8920796fb5d555b692aa5b8dd7892c294",
+      "gw_spectral.py": "e659ad90f11620315c073fdd4df35cdd528087d492302ca5c6f53f785c4b2035"
+    }
+  }
+}

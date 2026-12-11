@@ -1,0 +1,21 @@
+{
+  "id": "VAL-ROBEY-001",
+  "seed": 19920208,
+  "trials_per_training_size": 50000,
+  "batch_size": 500,
+  "training_sizes": [4, 16, 64],
+  "single_trial_fap": 0.01,
+  "minimum_binomial_pvalue": 0.0001,
+  "quadrature_nodes": 48,
+  "poisson_tail_bound": 1e-13,
+  "formula_tolerance": 1e-10,
+  "covariance_real": [[1.0, 0.25], [0.25, 1.5]],
+  "covariance_imaginary": [[0.0, 0.5], [-0.5, 0.0]],
+  "signals": [
+    {"name": "noise", "parallel_power": 0, "orthogonal_power": 0},
+    {"name": "matched_4", "parallel_power": 4, "orthogonal_power": 0},
+    {"name": "matched_10", "parallel_power": 10, "orthogonal_power": 0},
+    {"name": "partial_10", "parallel_power": 2.5, "orthogonal_power": 7.5},
+    {"name": "orthogonal_10", "parallel_power": 0, "orthogonal_power": 10}
+  ]
+}

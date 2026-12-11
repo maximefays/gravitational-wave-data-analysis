@@ -1,0 +1,13 @@
+{
+  "seed": 153412,
+  "repetitions": 60000,
+  "batches_for_variance_se": 60,
+  "dkw_alpha_per_distribution": 0.0001,
+  "single_trial_fap": 0.01,
+  "offsource_samples": 4,
+  "counterexample_amplitude": 3.0,
+  "response": [[1, 0], [0.2, 1], [1, -0.5]],
+  "covariance_real": [[1, 0, 0.3], [0, 1.5, 0.1], [0.3, 0.1, 1]],
+  "covariance_imag": [[0, 0.4, 0], [-0.4, 0, 0], [0, 0, 0]],
+  "signal": [1.1, -0.7]
+}

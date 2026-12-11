@@ -1,0 +1,15 @@
+# Transporting a ranking, a prevalence estimate and a prediction set
+
+Let X be a strain-derived measurement, Y a signal/glitch/noise label, P a training law and Q a target law. Which conditional distribution is physically stable across epochs? Three common equations use a density ratio, but each weights different objects.
+
+| Intended result | Assumption | Observable consequence |
+|---|---|---|
+| Recover target class proportions from unlabelled outputs | Class-conditional laws of a frozen classifier agree and its confusion columns are independent | Invert the target histogram b=Aπ. |
+| Transfer posterior class probabilities | P(X given Y)=Q(X given Y), with support in the training population | Multiply calibrated source posteriors by target/source class frequencies, then normalize. |
+| Transfer coverage of prediction sets | P(Y given X)=Q(Y given X), with known covariate density ratio | Weight calibration score ranks by the ratio of target to source feature density, including the test-case mass at infinity. |
+
+For a binary noise versus signal experiment under pure prevalence shift, the class prior is a multiplicative constant in posterior odds. Ordering by the exact likelihood ratio is stable. Precision, posterior probability that a trigger is astrophysical and expected rates can all change. Algebraically, with true positive probability β, noise false positive probability α and signal fraction π, the signal fraction among flagged trials is πβ/[πβ+(1−π)α]. Window definitions and population assumptions are part of π. An upstream search that changes which candidates enter the dataset can change both α and β.
+
+The two shift hypotheses rarely hold simultaneously. Consider a catalog with a noisier instrument whose glitch-score distribution spreads into the signal range. Pure prevalence correction can absorb that change into a spurious increase in inferred astrophysical abundance. Covariate weighting could work only if the conditional target to be predicted is stable given the chosen observations, the target domain has support and the ratios can be justified. A newly active detector can violate support. If part of the future support is invisible in training, two different conditional outcome laws may agree on every training case and prescribe opposite predictions there. No estimator can select between them from those training cases alone.
+
+For a new search, write which observations and labels exist on both sides, identify a physical cause of the proposed shift, and use data from independently characterized instrument states to challenge the assumed invariant. ML-LABELSHIFT-001 and ML-CONFORMAL-SHIFT-001 supply the different matrix and rank calculations. ML-SBC-001 supplies a test of computation relative to a generative model. Neither a low reconstruction loss nor a successful prior-predictive rank diagnostic verifies the chosen transport law in a new observing run. [Lipton et al., Eq. (1)](https://arxiv.org/abs/1802.03916v3) · [Angelopoulos and Bates, §4.5](https://arxiv.org/abs/2107.07511v6)

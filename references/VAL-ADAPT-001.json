@@ -1,0 +1,13 @@
+{
+  "design": "One fixed positive-frequency bin, two detectors, one unrestricted complex amplitude, known zero mean. C, f and phase fixture are taken from VAL-CIREDDU-001.json. No time, sky or template search.",
+  "training_sizes": [3, 8, 32, 128],
+  "noise_model": "Independent proper complex Gaussian columns with common coefficient covariance C. The K-column maximum-likelihood SCM includes either zero or one copy of the scored column. No centering, regularization or residual refit under the signal hypothesis.",
+  "seed": 2026121101,
+  "rng_streams": "PCG64 with SeedSequence([seed, K, phase]); phase 0 calibration and 1 evaluation. Each trial draws a fresh scored column and training set. Phases and K values have separate streams.",
+  "calibration_draws": 99999,
+  "evaluation_draws": 100000,
+  "batch_size": 1024,
+  "single_trial_fap": 0.01,
+  "minimum_pvalue": 0.00001,
+  "absolute_tolerance": 1e-10
+}

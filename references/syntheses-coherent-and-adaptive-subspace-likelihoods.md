@@ -1,0 +1,25 @@
+# Which coherent subspace score follows from the noise experiment?
+
+A GW burst and an unknown multichannel target can produce the same mathematical experiment. In one fixed complex Fourier bin let \(d\in\mathbb C^D\), with zero-mean proper Gaussian noise. Under signal add \(Fh\) for a specified response \(F\) and unrestricted complex amplitudes \(h\). Additional unknown coherent contamination \(Jb\) may occur under either hypothesis. To decide whether results transfer between disciplines, specify how the covariance, primary noise level and training observations enter the joint probability. A fixed false-alarm cut belongs to that experiment.
+
+## Known covariance and nested means
+
+For \(C=LL^H\) known, use \(x=L^{-1}d\), \(A=L^{-1}F\), \(B=L^{-1}J\). Take an orthonormal basis \(V\) of \(\operatorname{col}(B)^\perp\), set \(z=V^Hx\), \(M=V^HA\), and let \(P\) project onto \(\operatorname{col}(M)\). Profiling \(b\) under both hypotheses and \(h\) only under signal gives log likelihood gain \(E=z^HPz\). The residual is \(R=z^H(I-P)z\). Under noise, \(E\) and \(R\) are independent unit-scale gamma variables with shapes \(r=\operatorname{rank}M\) and \(v=\dim z-r\), omitting zero-dimensional energies. Under a fixed compatible signal, \(2E\) has noncentrality \(2\|Mh\|^2\). In real white noise, the projected squared norm directly has a chi-square law with the corresponding real rank. This identifies exactly which version of a matched subspace detector is a coherent burst GLRT. [Scharf & Friedlander](https://doi.org/10.1109/78.301849) · [Chatterji et al., Sec. II](https://arxiv.org/abs/gr-qc/0605002v2)
+
+With known shape and common unknown scalar variance, the residual provides a scale reference. For \(v>0\), \((E/r)/(R/v)\) has the real F law with \((2r,2v)\) degrees of freedom in the proper-complex case under noise. There is no independent residual when the alternative saturates the data. A two-detector, rank-two burst still admits an energy test if its absolute Gaussian noise scale is independently known. It lacks a residual-only reference for distinguishing instrumental mimicry. A direction computed from the same data also changes these distributions.
+
+## Unknown covariance with independent training
+
+To isolate covariance uncertainty omit \(J\). Let \(S=\sum_{k=1}^K w_kw_k^H\) be the unnormalized scatter from \(K\ge D\) independent signal-free secondary columns. For \(y=S^{-1/2}d\), define \(E_S,R_S\) from the whitened design \(S^{-1/2}F\). The same projection arithmetic yields several different rankings.
+
+| Primary/secondary assumptions | Ranking | Role of amplitude |
+|---|---|---|
+| Treat the secondary covariance estimate as a substitute in the fixed-metric score | \(E_S\) | A change of primary scale changes magnitude. |
+| Profile one unknown covariance using primary and secondary likelihoods with shared scale | \(E_S/(1+R_S)\) | The unit in the denominator is tied to unnormalized scatter. |
+| Allow an additional arbitrary positive primary-to-secondary noise scale | \(E_S/(E_S+R_S)\) | Invariance discards common primary amplitude. |
+
+For the shared-scale likelihood the determinant lemma converts augmented scatter determinants into \(1+E_S+R_S\) and \(1+R_S\), so the likelihood ratio is monotone in the middle row. With the extra primary scale, profiling it gives the angular contrast in the last row. Conditional on the realized training matrix the noise geometry remains unknown. A nuisance-independent null obtained by averaging over Gaussian training does not automatically hold conditional on any particular set of off-source spectra. Rescaling the scatter to \(S/K\) requires replacing the added unit by \(K\) in the shared-scale score. [Kraut & Scharf, Eqs. (15)–(27)](https://doi.org/10.1109/78.782198) · [Liu et al., adaptive detection review](https://arxiv.org/abs/2102.03474v1)
+
+For example, candidates with \((E_S,R_S)=(12,12)\) and \((2,0.2)\) rank in that order by fitted energy. The shared-scale likelihood ranks the second higher (ratios \(12/13\) and \(2/1.2\)); the angular score also favors it. These rankings ask whether signal evidence should be reduced for an unusually loud orthogonal component. If one observation includes a large null energy because of model error in the GW response, both adaptive ratios can penalize a real burst. Including the scored candidate in a *precomputed plug-in scatter* changes leverage and the sampling law. That operation differs from deriving a joint GLRT that profiles its nuisance separately under each model.
+
+**Research question.** Can a partially homogeneous model describe off-source to on-source changes after conditioning on detector state? Specify separately a common gain drift, a directional covariance change and a localized glitch. The angular score is invariant to the first, while the latter two can move its noise distribution. Evaluate a complete sky-and-time search at matched FAR before transferring a radar CFAR claim. Retrieve STAT-SUBSPACE-001, STAT-KELLY-001, STAT-ACE-001, PROB-ADAPT-001 and NET-PROJ-001 for the individual derivations.

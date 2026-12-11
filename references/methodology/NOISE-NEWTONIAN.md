@@ -1,0 +1,36 @@
+---
+id: NOISE-NEWTONIAN
+title: Design and evaluate a seismic witness array for Newtonian noise
+sources: [PAPER-BADARACCO-2019, PAPER-KOLEY-ADAPTIVE]
+supporting_sources: [THESIS-BADARACCO-2021]
+concepts: [NOISE-BODY-001, NOISE-PSARRAY-001, NOISE-MARGINALSENSOR-001, NOISE-NLMS-001, NOISE-RLS-001]
+---
+
+# Design and evaluate a seismic witness array for Newtonian noise
+
+**Define the estimand before choosing sensors.** Density perturbations produce gravitational acceleration of the test masses. Seismic isolation of their suspension addresses mechanical transmission. The gravity perturbation requires a separate field-to-gravity model or an independently measured target. Specify the test mass, projection onto its sensitive axis, analysis band, coordinates and whether the target is gravitational acceleration, equivalent strain, or an observed proxy such as ground tilt. A seismometer measures local motion. A correlated strain feature might also arise from mechanical or scattered-light coupling. [Badaracco & Harms, arXiv:1903.07936v1, §2](https://arxiv.org/pdf/1903.07936v1) · [Koley et al., arXiv:2404.13170v1, §§I–III, Figs. 1–4](https://arxiv.org/pdf/2404.13170v1)
+
+| Stage | Practical decision | Scientific control |
+|---|---|---|
+| Characterize the site | Calibrate sensor response and clocks, document axis, orientation, coordinates and self-noise. Estimate spectra and inter-sensor complex correlations across frequency and time. Inspect building resonances and different operating conditions. Identify evidence for Rayleigh waves, compressional and shear body waves, anisotropy and spatial changes. | Report measurement locations and epochs, including poorly sampled volumes. A covariance measured on the surface does not determine the entire underground field. |
+| Construct the target | Use the field covariance and a gravitational coupling model to predict witness–target CSD, or use a specified independent sensor as the measured target. Convert an acceleration prediction to displacement with the appropriate dynamical response, and to strain using the projected differential arm response and length. | Document modeled density, wave composition, geometry, boundaries, test-mass correlations and frequency band. Single-test-mass acceleration is insufficient to identify a differential strain spectrum. |
+| Choose array geometry | For a stationary linear predictor evaluate $R(f)=1-S_{yx}S_{xx}^{-1}S_{xy}/S_{yy}$, the ideal **residual power fraction**, at candidate locations (nonsingular witness CSD, target power positive). Include sensor self-noise in the witness matrix. Decide whether the objective is single-frequency or broadband. | Measure the marginal benefit of each additional site relative to the existing witnesses. Test sensitivity to sensor misplacement, inaccessible locations, wave mixture and uncertain field interpolation. Quote amplitude residual as $\sqrt{R}$. |
+| Deploy and predict | Align units and sampling, estimate transfer functions in a defined training epoch, then compare static, periodically updated and adaptive filters with identical sensors, target, frequency band and allowed latency. Record tap length, update interval, warm-up, dropouts, resets and stability. | A lower in-sample residual can reflect coefficient estimation noise. Use disjoint epochs for frozen filters and pre-update residuals for online filters. Document statistical errors in CSD estimates and effective averages. |
+| Report what changed | Show site map with sensor types and axes, measured vs modeled correlations, predicted NN spectrum with assumptions, measured proxy residuals, raw/clean target ASD and band-by-band temporal distributions. State any observed deterioration and uncertainty or limits for coupling to strain. | For a claim of astrophysical benefit, require independent signal-transfer and search-level validation on the actual strain product. If NN lies below total strain noise, quote a modeled projection or proxy result as such. |
+
+**Three source-calibrated examples.**
+
+- **Underground body-wave design.** Badaracco & Harms optimize configurations for a modeled isotropic homogeneous mixture of P and S waves under a small-cavity approximation. Their Eqs. (4)–(9) connect the modeled spatial correlations and acceleration. An optimal placement or residual inherits the wave speeds, composition, sensor self-noise and geometry assumed. The calculation supplies an array-design prediction. [Badaracco & Harms, §§2–4, Eqs. (2), (4)–(9)](https://arxiv.org/pdf/1903.07936v1)
+- **Site-informed Virgo placement.** Badaracco’s GSSI thesis describes a West End Building survey with 38 geophones. Chapter 8 combines measured spatial correlations with a gravitational kernel to estimate performance between measured positions. Figure 8.4 shows the site-dependent correlations at 15 Hz. Table 8.2 contrasts separate frequency optima against a layout optimized at 15 Hz. The available survey limits spatial interpolation, particularly at poorly sampled depths. These are projections for candidate geometries. [Badaracco, GSSI doctoral thesis, title page October 2020, §§8.2–8.5, Figs. 8.4–8.11, Table 8.2](https://iris.gssi.it/handle/20.500.12571/16065)
+- **Measured proxy performance.** Koley et al. predict the **Virgo North End Building tiltmeter** from seismic sensors. Figure 3 shows why this distinction matters: the predicted NN was far below the commissioning strain sensitivity. One of their updated-Wiener controls estimates and applies the filter on the same 1000 s, whereas the static filter fitted on the first 1000 s is applied to subsequent data. These controls have different access to the target (§IV). Their Eq. (19) uses ten times the base-ten logarithm of band-summed residual power divided by band-summed target power and Table I summarizes 10–15, 15–20 and 20–25 Hz for 1–7 August 2023. Figures 15–17 show when cancellation varied. Interpret these as comparisons of filters on measured tilt. Retain finite-training bias, diurnal variation, filter convergence and time order when assessing a deployment claim. [Koley et al., §§II–VI, Fig. 3, Figs. 15–17, Table I](https://arxiv.org/pdf/2404.13170v1)
+
+**Scope and alternatives.** Target identification and units are fundamental. Modeling, site surveying and independent target tests serve complementary roles. Static Wiener, updated Wiener, normalized LMS and recursive least squares respond differently to drift and sensor correlation. The choice depends on deployment latency and measured nonstationarity. [Body-wave target](../NOISE-BODY-001.md) · [P/S geometry](../NOISE-PSARRAY-001.md) · [Marginal sensor gain](../NOISE-MARGINALSENSOR-001.md) · [NLMS prediction timing](../NOISE-NLMS-001.md) · [RLS historical weighting](../NOISE-RLS-001.md)
+
+## Related references
+
+- [NOISE-BODY-001](../NOISE-BODY-001.md)
+- [NOISE-PSARRAY-001](../NOISE-PSARRAY-001.md)
+- [NOISE-MARGINALSENSOR-001](../NOISE-MARGINALSENSOR-001.md)
+- [NOISE-NLMS-001](../NOISE-NLMS-001.md)
+- [NOISE-RLS-001](../NOISE-RLS-001.md)
+- [Newtonian Noise Studies in 2nd and 3rd Generation Gravitational-Wave Interferometric Detectors](https://iris.gssi.it/handle/20.500.12571/16065) · October 2020 title page; repository date 2021-02-01

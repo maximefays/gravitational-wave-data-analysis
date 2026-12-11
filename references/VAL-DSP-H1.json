@@ -1,0 +1,20 @@
+{
+  "dataset": "GWTC-1-confident / GW150914-v3 / H1 4 kHz 32 s R1, O1",
+  "dataset_doi": "10.7935/82H3-HH23",
+  "url": "https://gwosc.org/eventapi/json/GWTC-1-confident/GW150914/v3/H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+  "filename": "H-H1_GWOSC_4KHZ_R1-1126259447-32.hdf5",
+  "sha256": "c5ea87beced5094b56b4d694f3a36e6d59f74d3a46e546b980a6a199d1f252a9",
+  "strain_dataset": "strain/Strain",
+  "record_start_gps": 1126259447,
+  "sample_rate_hz": 4096,
+  "training_gps": [1126259447, 1126259459],
+  "test_gps": [1126259471, 1126259475],
+  "segment_seconds": 4,
+  "stride_seconds": 2,
+  "report_band_hz": [40,300],
+  "dq": ["DATA","CBC_CAT1","CBC_CAT2","BURST_CAT1","BURST_CAT2"],
+  "hardware_injection": ["NO_CBC_HW_INJ","NO_BURST_HW_INJ"],
+  "window": "periodic Hann, no detrending",
+  "injections": "none added",
+  "background": "none constructed"
+}

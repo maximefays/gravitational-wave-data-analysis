@@ -1,0 +1,50 @@
+{
+  "all_passed": true,
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "sha256": {
+      "VAL-UNIFIED-001.json": "21e42434367229c37977835fdc413ecba526c461cd0ca9581848cd8f1ea5e9ed",
+      "VAL-UNIFIED-001.py": "dba4223e006b90b16628754940aeafba24fc256f7f80ba1c5fb455d6ec37a565"
+    }
+  },
+  "gaussian": {
+    "covariance_alias": true,
+    "null": {
+      "mean": 0.0022629367854494907,
+      "mean_se": 0.0035355339059327377,
+      "mean_target": 0,
+      "passed": true,
+      "variance": 0.4976244860136923,
+      "variance_se": 0.004009639224183113,
+      "variance_target": 0.5
+    },
+    "quadrature": {
+      "covariance_density": 0.03977217896935812,
+      "integrated": 0.039772178969358106,
+      "passed": true,
+      "scipy_error_estimate": 3.887200969424521e-10
+    },
+    "signal": {
+      "mean": 0.7547189167226185,
+      "mean_se": 0.004759858191164943,
+      "mean_target": 0.75,
+      "passed": true,
+      "variance": 0.9009050347110442,
+      "variance_se": 0.0072535559718696786,
+      "variance_target": 0.90625
+    }
+  },
+  "sky": {
+    "auto": 0.40000000000000124,
+    "min_eigenvalue": 0.20499921915584746,
+    "passed": true,
+    "rotated_colocated": 0.3255513826650146,
+    "rotated_target": 0.3255513826650136,
+    "separated_cross_imag": 0.0,
+    "separated_cross_real": 0.19500078084415373
+  }
+}

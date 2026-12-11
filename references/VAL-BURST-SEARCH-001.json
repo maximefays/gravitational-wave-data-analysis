@@ -1,0 +1,15 @@
+{
+  "seed": 2026121114,
+  "calibration_draws": 19999,
+  "evaluation_draws": 80000,
+  "alpha": 0.01,
+  "batch_size": 500,
+  "frequencies_hz": [100, 150],
+  "track_bin_indices": [[0,0,0,0,0,0,0,0],[0,0,0,0,1,1,1,1]],
+  "delay_seconds": [0.0, 0.003],
+  "chirp_rate_hz_s": 2.0,
+  "durations_s": [0.5, 1, 2],
+  "sample_rate_hz": 4096,
+  "auto_fixture": {"frequencies":64, "affected_bins":4, "loud_amplitude":32, "neighbor_each_side":4},
+  "interval_coverage": 0.95
+}

@@ -1,0 +1,178 @@
+{
+  "all_passed": true,
+  "chirp": {
+    "passed": true,
+    "rows": [
+      {
+        "duration_s": 0.5,
+        "integral_prediction": 0.9863724984517128,
+        "power_retained": 0.9863725145064526,
+        "sweep_in_bins": 0.5
+      },
+      {
+        "duration_s": 1,
+        "integral_prediction": 0.800304796222644,
+        "power_retained": 0.8003048449019066,
+        "sweep_in_bins": 2.0
+      },
+      {
+        "duration_s": 2,
+        "integral_prediction": 0.08908142917254265,
+        "power_retained": 0.08908141845490757,
+        "sweep_in_bins": 8.0
+      }
+    ]
+  },
+  "cluster": {
+    "single_site": {
+      "energies": [
+        0.9999999999999993,
+        1.0,
+        1.0
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    "sky_matched": {
+      "energies": [
+        1.9999999999999991,
+        1.232595164407831e-32,
+        1.0
+      ],
+      "expected": [
+        2,
+        0,
+        1
+      ],
+      "passed": true
+    }
+  },
+  "consistency": {
+    "both_sites": {
+      "expected": false,
+      "flag": false,
+      "passed": true,
+      "signed_window_fractions": [
+        0.0,
+        0.0
+      ],
+      "stationarity_ratios": [
+        64.9375,
+        64.9375
+      ]
+    },
+    "one_site": {
+      "expected": true,
+      "flag": true,
+      "passed": true,
+      "signed_window_fractions": [
+        0.0625,
+        0.0
+      ],
+      "stationarity_ratios": [
+        64.9375,
+        1.0
+      ]
+    }
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64, SeedSequence([seed, phase])",
+    "scipy": "1.18.1",
+    "seed": 2026121114,
+    "sha256": {
+      "VAL-BURST-SEARCH-001.json": "eb91cc31b3cd6a10f863f022f68d3503edcd30296bf35ef7e1fcd168a7823d25",
+      "VAL-BURST-SEARCH-001.py": "29486ac44ee670758e92b7173f645a3f9dc575df7c03a1dcb04e89027fea162c",
+      "gw_network.py": "b9ea64140224dbfa7de5bf33dabfa127957ce0398cb0119d9c7a261f872918db"
+    }
+  },
+  "passed_checks": 6,
+  "total_checks": 6,
+  "trials": {
+    "ascending_calibration_rank": 19800,
+    "beta_binomial_predictive_95": [
+      681,
+      927
+    ],
+    "beta_binomial_predictive_9999": [
+      576,
+      1066
+    ],
+    "evaluation_draws": 80000,
+    "fixed_cut_binomial_pvalue": 0.1075848993395424,
+    "fixed_tail_at_frozen_cut": 0.01101576270065135,
+    "fixed_tail_quad_error": 1.0875403341629566e-09,
+    "methods": {
+      "one_track_one_delay": {
+        "fixed_cell_cut": {
+          "conditional_exact_95": [
+            0.010881616095095048,
+            0.012379114822082904
+          ],
+          "cut": 0.8363986735032403,
+          "exceedances": 929,
+          "fraction": 0.0116125
+        },
+        "own_cut": {
+          "conditional_exact_95": [
+            0.010881616095095048,
+            0.012379114822082904
+          ],
+          "cut": 0.8363986735032403,
+          "exceedances": 929,
+          "fraction": 0.0116125
+        }
+      },
+      "two_tracks_one_delay": {
+        "fixed_cell_cut": {
+          "conditional_exact_95": [
+            0.020188517325397975,
+            0.02219641577685091
+          ],
+          "cut": 0.8363986735032403,
+          "exceedances": 1694,
+          "fraction": 0.021175
+        },
+        "own_cut": {
+          "conditional_exact_95": [
+            0.010566970656257831,
+            0.012043789565791737
+          ],
+          "cut": 0.9352556876420713,
+          "exceedances": 903,
+          "fraction": 0.0112875
+        }
+      },
+      "two_tracks_two_delays": {
+        "fixed_cell_cut": {
+          "conditional_exact_95": [
+            0.04060809272960638,
+            0.043400244694986226
+          ],
+          "cut": 0.8363986735032403,
+          "exceedances": 3359,
+          "fraction": 0.0419875
+        },
+        "own_cut": {
+          "conditional_exact_95": [
+            0.011390201395841628,
+            0.01292048267126053
+          ],
+          "cut": 1.0284898865844907,
+          "exceedances": 971,
+          "fraction": 0.0121375
+        }
+      }
+    },
+    "passed": true,
+    "track_covariance_mc_se": 0.0005283514488417563,
+    "track_covariance_observed": 0.06264357226195884,
+    "track_covariance_predicted": 0.0625
+  }
+}

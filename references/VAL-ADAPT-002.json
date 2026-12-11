@@ -1,0 +1,15 @@
+{
+  "design": "Two predetermined independent noise cells at the same fixed frequency, two detectors, one fixed response and a separately profiled complex amplitude per cell. The search score is their maximum. All columns have the Cireddu fixture covariance, positive imaginary C[0,1] and known zero mean.",
+  "fits": "Each independent search trial draws K+2 iid proper complex Gaussian columns. Off-source uses the first K. Inclusive uses the last K, including the two scored columns at the end. Use the same uncentered SCM divided by K for both scores in a search. No loading, centering or signal-residual covariance refit.",
+  "training_sizes": [3, 8, 32, 128],
+  "seed": 2026121102,
+  "rng_streams": "PCG64 SeedSequence([seed, K, phase]); 0 for calibration, 1 for evaluation. Estimators and controls share draws within a phase and training size. Every search, including its covariance, is redrawn.",
+  "calibration_draws": 99999,
+  "evaluation_draws": 250000,
+  "batch_size": 1024,
+  "search_fap": 0.01,
+  "dependence_probe_marginal_fap": 0.2,
+  "minimum_pvalue": 0.00001,
+  "absolute_tolerance": 1e-10,
+  "uncertainty": "The trial is a pair of cells. Record exact pointwise 95% binomial intervals for each event over independent search trials. At an empirical cut the interval conditions on the fitted cut; the beta-binomial predictive interval also averages over finite calibration. Each fixed-cut check compares the empirical count with its analytical probability using a two-sided exact binomial test."
+}

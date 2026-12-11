@@ -1,0 +1,11 @@
+{
+  "categories": ["miss", "soft", "loud"],
+  "probabilities_by_class": [[0.8, 0.18, 0.02], [0.2, 0.3, 0.5]],
+  "interim_high_fraction": 0.5,
+  "population_high_fractions": [0.25, 0.75],
+  "prior_model_odds": 0.3333333333333333,
+  "observed_categories": [1, 2],
+  "gamma_prior_shape": 2.0,
+  "gamma_prior_rate": 1.0,
+  "quadrature_threshold": 4.0
+}

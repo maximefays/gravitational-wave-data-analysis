@@ -1,0 +1,115 @@
+{
+  "all_passed": true,
+  "checks": {
+    "both_mirrors_have_zero_residual": true,
+    "full_response_rank_distinct_planes": true,
+    "independent_waveforms_resolve_this_mirror": true,
+    "nonzero_signal_in_all_sites": true,
+    "normalized_closure_equals_profile_residual": true,
+    "signed_minors_kill_both_columns": true,
+    "two_independent_baselines": true,
+    "two_source_descriptions_match": true,
+    "two_unit_directions_identical_delays": true,
+    "weighted_reconstruction_matches_constrained_fit": true
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "seed": null,
+    "sha256": {
+      "VAL-GURSEL-001.json": "5d9566cacbc1e97e3b37cf75d5e3fef21597e41715756b56618dc8ae1f09239a",
+      "VAL-GURSEL-001.py": "7f8a49dbb307c2f32773fc4580e7bc70941dcab9b5f9d42cdf431efc17c15d0c",
+      "gw_network.py": "b9ea64140224dbfa7de5bf33dabfa127957ce0398cb0119d9c7a261f872918db"
+    },
+    "uncertainty": "Deterministic floating-point residuals with configured tolerance."
+  },
+  "least_squares": {
+    "closure": 3.0,
+    "closure_variance": 14.0,
+    "fitted_strain": [
+      1.2142857142857142,
+      2.857142857142857,
+      4.071428571428571
+    ],
+    "null_energy": 0.6428571428571431,
+    "polarization": [
+      1.2142857142857144,
+      2.857142857142858
+    ],
+    "signed_minors": [
+      -1.0,
+      -1.0,
+      1.0
+    ]
+  },
+  "mirror": {
+    "differential_arrivals_site_radius_over_c": [
+      [
+        0.12000000000000005,
+        -0.7199999999999999
+      ],
+      [
+        0.12000000000000005,
+        -0.7199999999999999
+      ]
+    ],
+    "independent_profiles_null_energies": [
+      3.851859888774472e-33,
+      0.5927752859624005
+    ],
+    "maximum_strain_errors": [
+      1.6653345369377348e-16,
+      2.220446049250313e-16
+    ],
+    "polarization_amplitudes": [
+      [
+        -2.396569462329938,
+        0.019875871907286274
+      ],
+      [
+        1.0524479489942302,
+        -1.4138537423174697
+      ]
+    ],
+    "response_matrices": [
+      [
+        [
+          0.1551999999999999,
+          -0.38400000000000006
+        ],
+        [
+          -0.057015316289918155,
+          0.6076921938165306
+        ],
+        [
+          -0.38400000000000006,
+          -0.36
+        ]
+      ],
+      [
+        [
+          0.1551999999999999,
+          0.38400000000000006
+        ],
+        [
+          0.44181531628991844,
+          0.22369219381653044
+        ],
+        [
+          0.3840000000000001,
+          -0.3599999999999998
+        ]
+      ]
+    ],
+    "shared_pulse_null_energies": [
+      6.319457630020618e-33,
+      2.2750047468074224e-33
+    ],
+    "shared_unit_strain": [
+      -0.3795799153660039,
+      0.1487195781088555,
+      0.9131273596480731
+    ]
+  }
+}

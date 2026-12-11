@@ -1,0 +1,77 @@
+{
+  "all_passed": true,
+  "checks": {
+    "array": {
+      "1": {
+        "angular_residual": 0.33047403292987454,
+        "passed": true,
+        "quoted_rounded_residual": 0.38,
+        "reproduces_quoted_rounding": false,
+        "sensors": 1,
+        "spectral_residual": 0.33047403292987443
+      },
+      "2": {
+        "angular_residual": 0.03943650128003939,
+        "passed": true,
+        "quoted_rounded_residual": 0.09,
+        "reproduces_quoted_rounding": false,
+        "sensors": 2,
+        "spectral_residual": 0.03943650128003928
+      }
+    },
+    "evidence": {
+      "common_pulse_data": {
+        "integrated_log_bayes_factor": 1.3108256237659914,
+        "log_bayes_factor": 1.3108256237659903,
+        "passed": true,
+        "unrestricted_two_polarization_null_energy": 0.0
+      },
+      "opposite_pulse_data": {
+        "integrated_log_bayes_factor": -6.689174376234009,
+        "log_bayes_factor": -6.689174376234004,
+        "passed": true,
+        "unrestricted_two_polarization_null_energy": 0.0
+      }
+    },
+    "seismic": {
+      "aligned": {
+        "magnitude_bound": 0.6,
+        "mc_se": 0.001997851927230649,
+        "measured_real": 0.0029993674464614444,
+        "passed": true,
+        "predicted_real": 0.0
+      },
+      "body_wave": {
+        "double_frequency_power_ratio": 0.0625,
+        "one_mass_3hz_strain2_per_hz": 9.7080103786846e-44,
+        "passed": true
+      },
+      "opposite_quarter_cycle": {
+        "magnitude_bound": 0.6,
+        "mc_se": 0.002920458584927865,
+        "measured_real": -0.60129798366324,
+        "passed": true,
+        "predicted_real": -0.6
+      },
+      "quarter_cycle": {
+        "magnitude_bound": 0.6,
+        "mc_se": 0.002920458584927865,
+        "measured_real": 0.60129798366324,
+        "passed": true,
+        "predicted_real": 0.6
+      }
+    }
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "seed": 2026121110,
+    "sha256": {
+      "VAL-GLITCH-NOISE-001.json": "fd0ef32c90f1190527c83c133c41640bd28b3c999243e7487637804e512bb4fe",
+      "VAL-GLITCH-NOISE-001.py": "5b7d9bb67219a16a4fb4304f765e6c9c20a108066d9b82a661dbde2e440534e3"
+    }
+  }
+}

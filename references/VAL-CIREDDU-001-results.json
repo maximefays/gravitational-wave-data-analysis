@@ -1,0 +1,46 @@
+{
+  "all_passed": true,
+  "checks": {
+    "eq7_normalized_density": true,
+    "eq7_quadratic": true,
+    "eq8_inner_product": true,
+    "profile_likelihood": true,
+    "transpose_changes_profile": true,
+    "transpose_changes_quadratic": true,
+    "whitening": true
+  },
+  "covariance_eigenvalues": [
+    0.5,
+    1.5
+  ],
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": null,
+    "scipy": "1.18.1",
+    "sha256": {
+      "VAL-CIREDDU-001.json": "7cee6799f1718694d453beb904bef9d190b57bd0d762ca3047df7a991124f64a",
+      "VAL-CIREDDU-001.py": "755db3f6f9034130f0d15a1a597fd88d29bb9c237dc7379ffcc6c78535eb522c",
+      "gw_network.py": "b9ea64140224dbfa7de5bf33dabfa127957ce0398cb0119d9c7a261f872918db"
+    }
+  },
+  "eq7_logpdf": -6.00177769924702,
+  "eq7_quadratic": 4.0,
+  "eq8_inner_product": 8.0,
+  "log_determinant_pi_c": 2.0017776992470195,
+  "network": {
+    "null_energy": 1.0000000000000004,
+    "rank": 1,
+    "signal_energy": 2.9999999999999996
+  },
+  "oracle": {
+    "logpdf": -6.001777699247018,
+    "profile_gain": 2.999999999999999,
+    "quadratic": 3.999999999999999
+  },
+  "transposed_covariance": {
+    "profile_gain": 0.3333333333333333,
+    "quadratic": 1.3333333333333333
+  }
+}

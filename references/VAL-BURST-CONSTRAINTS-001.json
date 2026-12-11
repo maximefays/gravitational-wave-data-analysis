@@ -1,0 +1,14 @@
+{
+  "strong_response": 1.0,
+  "weak_response": 0.25,
+  "hard_alignment_cutoff": 0.1,
+  "regularizer": 0.25,
+  "weak_direction_derivative": 0.5,
+  "variability_penalty": 1.0,
+  "marginal_fap": 0.01,
+  "null_draws": 100000,
+  "seed": 2026121114,
+  "minimum_binomial_pvalue": 0.00001,
+  "absolute_tolerance": 1e-10,
+  "design": "Fixed sky and two real Gaussian response-plane coordinates for the tail study. Deterministic two-direction, two-pixel example for the sky-search ordering."
+}

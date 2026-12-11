@@ -1,0 +1,563 @@
+{
+  "all_passed": true,
+  "config": {
+    "batch_size": 500,
+    "covariance_imaginary": [
+      [
+        0.0,
+        0.5
+      ],
+      [
+        -0.5,
+        0.0
+      ]
+    ],
+    "covariance_real": [
+      [
+        1.0,
+        0.25
+      ],
+      [
+        0.25,
+        1.5
+      ]
+    ],
+    "formula_tolerance": 1e-10,
+    "id": "VAL-ROBEY-001",
+    "minimum_binomial_pvalue": 0.0001,
+    "poisson_tail_bound": 1e-13,
+    "quadrature_nodes": 48,
+    "seed": 19920208,
+    "signals": [
+      {
+        "name": "noise",
+        "orthogonal_power": 0,
+        "parallel_power": 0
+      },
+      {
+        "name": "matched_4",
+        "orthogonal_power": 0,
+        "parallel_power": 4
+      },
+      {
+        "name": "matched_10",
+        "orthogonal_power": 0,
+        "parallel_power": 10
+      },
+      {
+        "name": "partial_10",
+        "orthogonal_power": 7.5,
+        "parallel_power": 2.5
+      },
+      {
+        "name": "orthogonal_10",
+        "orthogonal_power": 10,
+        "parallel_power": 0
+      }
+    ],
+    "single_trial_fap": 0.01,
+    "training_sizes": [
+      4,
+      16,
+      64
+    ],
+    "trials_per_training_size": 50000
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1"
+  },
+  "passed_checks": 45,
+  "rows": [
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.3807573876510551,
+        "crossings": 480,
+        "exact_binomial_95": [
+          0.008763884183615086,
+          0.01049376461035027
+        ],
+        "measured": 0.0096,
+        "passed": true,
+        "predicted": 0.009999999999999995,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.5145803951808392,
+        "crossings": 485,
+        "exact_binomial_95": [
+          0.008859481179105577,
+          0.010598151410264236
+        ],
+        "measured": 0.0097,
+        "passed": true,
+        "predicted": 0.010000000000000002,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "noise",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.009999999999999823,
+      "threshold": 20.429364830766318,
+      "training_size": 4
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.6526638196870573,
+        "crossings": 5881,
+        "exact_binomial_95": [
+          0.11480847078491102,
+          0.12047600459754247
+        ],
+        "measured": 0.11762,
+        "passed": true,
+        "predicted": 0.11828225760724995,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.6038058297282443,
+        "crossings": 24298,
+        "exact_binomial_95": [
+          0.48157003719172387,
+          0.490351593122165
+        ],
+        "measured": 0.48596,
+        "passed": true,
+        "predicted": 0.4871214970966001,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "matched_4",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.11828225760724981,
+      "threshold": 20.429364830766318,
+      "training_size": 4
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.907818707677698,
+        "crossings": 18483,
+        "exact_binomial_95": [
+          0.36542658227367997,
+          0.3739085543201613
+        ],
+        "measured": 0.36966,
+        "passed": true,
+        "predicted": 0.36991840033513673,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.8932451370830785,
+        "crossings": 47106,
+        "exact_binomial_95": [
+          0.9400373736994327,
+          0.9441511115504575
+        ],
+        "measured": 0.94212,
+        "passed": true,
+        "predicted": 0.9422514214707205,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "matched_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.36991840033513673,
+      "threshold": 20.429364830766318,
+      "training_size": 4
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.7900216505444957,
+        "crossings": 8178,
+        "exact_binomial_95": [
+          0.16032755349583025,
+          0.16683155498248914
+        ],
+        "measured": 0.16356,
+        "passed": true,
+        "predicted": 0.16312525387862917,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.8566695012093548,
+        "crossings": 13686,
+        "exact_binomial_95": [
+          0.2698151000744421,
+          0.2776511849581062
+        ],
+        "measured": 0.27372,
+        "passed": true,
+        "predicted": 0.27336320706714057,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "partial_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.16312525387862892,
+      "threshold": 20.429364830766318,
+      "training_size": 4
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.7557961211074271,
+        "crossings": 5373,
+        "exact_binomial_95": [
+          0.10475827685613308,
+          0.11020738881543546
+        ],
+        "measured": 0.10746,
+        "passed": true,
+        "predicted": 0.10703572319951728,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.5145803951808392,
+        "crossings": 485,
+        "exact_binomial_95": [
+          0.008859481179105577,
+          0.010598151410264236
+        ],
+        "measured": 0.0097,
+        "passed": true,
+        "predicted": 0.010000000000000002,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "orthogonal_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.10703572319951699,
+      "threshold": 20.429364830766318,
+      "training_size": 4
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.458311440305627,
+        "crossings": 483,
+        "exact_binomial_95": [
+          0.008821239566414297,
+          0.010556399496296375
+        ],
+        "measured": 0.00966,
+        "passed": true,
+        "predicted": 0.010000000000000009,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.7024425122083844,
+        "crossings": 491,
+        "exact_binomial_95": [
+          0.008974228281689594,
+          0.010723384954372238
+        ],
+        "measured": 0.00982,
+        "passed": true,
+        "predicted": 0.010000000000000002,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "noise",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.009999999999999749,
+      "threshold": 6.1628678996655255,
+      "training_size": 16
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.9299922926829524,
+        "crossings": 18656,
+        "exact_binomial_95": [
+          0.36887830917688524,
+          0.3773764255140772
+        ],
+        "measured": 0.37312,
+        "passed": true,
+        "predicted": 0.3729296059352115,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.18993479529936036,
+        "crossings": 24503,
+        "exact_binomial_95": [
+          0.48566893715565634,
+          0.4944522170687327
+        ],
+        "measured": 0.49006,
+        "passed": true,
+        "predicted": 0.4871214970966001,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "matched_4",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.3729296059352112,
+      "threshold": 6.1628678996655255,
+      "training_size": 16
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.8239337205358486,
+        "crossings": 43234,
+        "exact_binomial_95": [
+          0.8616505490895934,
+          0.867667045754596
+        ],
+        "measured": 0.86468,
+        "passed": true,
+        "predicted": 0.8650153694963632,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.7372383710276572,
+        "crossings": 47095,
+        "exact_binomial_95": [
+          0.9398137403466167,
+          0.9439347711238859
+        ],
+        "measured": 0.9419,
+        "passed": true,
+        "predicted": 0.9422514214707205,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "matched_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.8650153694963632,
+      "threshold": 6.1628678996655255,
+      "training_size": 16
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.7565326875216993,
+        "crossings": 13151,
+        "exact_binomial_95": [
+          0.25916475032530417,
+          0.2669027788160773
+        ],
+        "measured": 0.26302,
+        "passed": true,
+        "predicted": 0.26241157625713596,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.026927300270763982,
+        "crossings": 13889,
+        "exact_binomial_95": [
+          0.27385700733711316,
+          0.28172880568331776
+        ],
+        "measured": 0.27778,
+        "passed": true,
+        "predicted": 0.27336320706714057,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "partial_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.26241157625713585,
+      "threshold": 6.1628678996655255,
+      "training_size": 16
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.48555243974587514,
+        "crossings": 2615,
+        "exact_binomial_95": [
+          0.050364622209767534,
+          0.05428755904775482
+        ],
+        "measured": 0.0523,
+        "passed": true,
+        "predicted": 0.05161053663365016,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.7024425122083844,
+        "crossings": 491,
+        "exact_binomial_95": [
+          0.008974228281689594,
+          0.010723384954372238
+        ],
+        "measured": 0.00982,
+        "passed": true,
+        "predicted": 0.010000000000000002,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "orthogonal_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.05161053663365001,
+      "threshold": 6.1628678996655255,
+      "training_size": 16
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.9283605536079429,
+        "crossings": 502,
+        "exact_binomial_95": [
+          0.009184683063288106,
+          0.010952894943436353
+        ],
+        "measured": 0.01004,
+        "passed": true,
+        "predicted": 0.009999999999999967,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.7360571571964574,
+        "crossings": 492,
+        "exact_binomial_95": [
+          0.00899335601615074,
+          0.01074425400394133
+        ],
+        "measured": 0.00984,
+        "passed": true,
+        "predicted": 0.010000000000000002,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "noise",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.009999999999999754,
+      "threshold": 4.932093302359362,
+      "training_size": 64
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.794656534481757,
+        "crossings": 22966,
+        "exact_binomial_95": [
+          0.4549443844477305,
+          0.4637003393239591
+        ],
+        "measured": 0.45932,
+        "passed": true,
+        "predicted": 0.45874052679280114,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.8091108461173804,
+        "crossings": 24329,
+        "exact_binomial_95": [
+          0.48218985191613634,
+          0.4909717064036732
+        ],
+        "measured": 0.48658,
+        "passed": true,
+        "predicted": 0.4871214970966001,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "matched_4",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.45874052679280075,
+      "threshold": 4.932093302359362,
+      "training_size": 64
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.10257505480353521,
+        "crossings": 46483,
+        "exact_binomial_95": [
+          0.927383519158479,
+          0.9318864457577396
+        ],
+        "measured": 0.92966,
+        "passed": true,
+        "predicted": 0.9277598066688162,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.3005391424851015,
+        "crossings": 47167,
+        "exact_binomial_95": [
+          0.9412776746309328,
+          0.9453506651396628
+        ],
+        "measured": 0.94334,
+        "passed": true,
+        "predicted": 0.9422514214707205,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "matched_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.927759806668816,
+      "threshold": 4.932093302359362,
+      "training_size": 64
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.44866601643572623,
+        "crossings": 13589,
+        "exact_binomial_95": [
+          0.2678838889099089,
+          0.27570262167510334
+        ],
+        "measured": 0.27178,
+        "passed": true,
+        "predicted": 0.2733033836241358,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.5707568246785911,
+        "crossings": 13611,
+        "exact_binomial_95": [
+          0.26832188737551266,
+          0.2761445720527082
+        ],
+        "measured": 0.27222,
+        "passed": true,
+        "predicted": 0.27336320706714057,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "partial_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.2733033836241358,
+      "threshold": 4.932093302359362,
+      "training_size": 64
+    },
+    {
+      "adaptive": {
+        "binomial_pvalue": 0.7030184033553288,
+        "crossings": 915,
+        "exact_binomial_95": [
+          0.017143190390307823,
+          0.019513202465279555
+        ],
+        "measured": 0.0183,
+        "passed": true,
+        "predicted": 0.01853951292833903,
+        "trials": 50000
+      },
+      "known_covariance": {
+        "binomial_pvalue": 0.7360571571964574,
+        "crossings": 492,
+        "exact_binomial_95": [
+          0.00899335601615074,
+          0.01074425400394133
+        ],
+        "measured": 0.00984,
+        "passed": true,
+        "predicted": 0.010000000000000002,
+        "trials": 50000
+      },
+      "known_threshold": 4.605170185988091,
+      "signal": "orthogonal_10",
+      "source_agrees_with_noncentral_f": true,
+      "source_finite_sum": 0.018539512928338983,
+      "threshold": 4.932093302359362,
+      "training_size": 64
+    }
+  ],
+  "sha256": {
+    "VAL-ADAPT-001.py": "f388a9a2825595bed3dbb8feb97d52a1ebe2b37197d94bac561c6efc2456256f",
+    "VAL-ROBEY-001.json": "8a77c653bbbd713ef68041043aa950f6a9434f071e3ba029f72b6e4e04c95589",
+    "VAL-ROBEY-001.py": "8100d75197e07ec4f68066a0657d1a9f23386af34cc827c608b1fefd966ce06f",
+    "adapt001.py": "74e87eba4f6e15f38cd3dba452bb7ebce6dc13b2a2bae624b91f9e88fd8734a9"
+  },
+  "total_checks": 45
+}

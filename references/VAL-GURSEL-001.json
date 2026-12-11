@@ -1,0 +1,16 @@
+{
+  "study": "VAL-GURSEL-001",
+  "design": "Fixed, already time-aligned real strain samples. Compare exactly two directions with identical delays. No stochastic draws, filtering, trigger selection, sky optimization or estimation of noise.",
+  "least_squares_fixture": {
+    "response": [[1, 0], [0, 1], [1, 1]],
+    "site_variances": [1, 4, 9],
+    "data": [1, 2, 6]
+  },
+  "mirror_fixture": {
+    "equatorial_site_longitude_deg": [0, 90, 180],
+    "first_arm_angle_north_of_east_deg": [0, 30, 45],
+    "true_propagation_vector": [0.36, 0.48, 0.8],
+    "pulse_samples": [0, 1, -0.5, 0.25, 0]
+  },
+  "absolute_tolerance": 1e-12
+}

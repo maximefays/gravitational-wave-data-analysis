@@ -1,0 +1,9 @@
+# One-sided power for a specified signal polarity
+
+Scharf and Friedlander's Sec. V fits a nonnegative amplitude for a known real signal direction. With known noise level, write its standardized signed output as \(Z\sim N(a,1)\). For a positive threshold \(c^2\), the fitted energy \(\max(0,Z)^2\) exceeds threshold exactly when \(Z>c\). Its power is \(\Phi(a-c)\).
+
+On printed p. 2150, Eq. (5.14) instead weights the upper tail of the noncentral \(\chi^2_1(a^2)\) by the probability of a positive sign. For \(a=c=1\), this gives approximately \(0.4398\). The signed event has probability \(0.5\). Both calculations agree at \(a=0\) because sign and magnitude are independent for a centered normal. A correctly calibrated noise-only threshold can therefore conceal the power error. The paper's signed-normal form in Eq. (5.17) gives the signed-event result. [Institutional copy, Sec. V](https://mountainscholar.org/bitstream/10217/740/1/ECElls00006.pdf#page=5)
+
+For an unknown scalar noise level the denominator adds an independent residual variance estimate. With \(v\) real residual degrees of freedom the standardized signed statistic follows a noncentral \(t_v(a)\). Compute the upper tail at the signed threshold. Eq. (6.12) prints the null sign probability even on its detection-probability line. The one-sided expression in Eq. (6.18) uses the signed \(t\) law. REVIEW-SUBSPACE-001 gives the comparison with matched threshold units. These observations concern the printed rank-one, known-polarity branch. Sections VII–VIII give separate tests for unrestricted subspace amplitudes. They use both polarities. [Institutional copy, Sec. VI](https://mountainscholar.org/bitstream/10217/740/1/ECElls00006.pdf#page=7)
+
+Two agents separately compared the paper's expressions with the rejection event. VAL-SUBSPACE-001 includes a deterministic check of Eq. (5.14). This is an independent review of the cited 1994 edition.

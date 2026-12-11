@@ -1,0 +1,70 @@
+# Domains are coverage targets. The generated index lists existing entries.
+version: 3
+domains:
+  physics:
+    geometry: [linearized gravity, metric perturbation, radiation, transverse-traceless gauge, tensor vector and scalar polarizations]
+    observables: [strain, characteristic strain, root-sum-square strain, energy flux, source energetics, physical waveform constraints]
+  detector-response:
+    measurement: [detector tensor, polarization basis, antenna pattern, geometric time delay, sky coordinates, Earth rotation]
+    instrument: [long-wavelength limit, transfer function, calibration uncertainty, network sensitivity, dominant polarization frame, geometric degeneracy]
+  probability:
+    laws: [real and complex Gaussian distributions, conditional probability, marginalization, covariance, quadratic forms, central and noncentral chi-square, Wishart matrices, extreme values]
+    estimation: [sufficiency, identifiability, bias, variance, maximum likelihood, maximum a posteriori, Fisher information, Cramér–Rao bound, bootstrap, empirical distribution]
+  stochastic-processes:
+    models: [stationarity, ergodicity, autocorrelation, cross-correlation, Gaussian processes, coloured noise, cyclostationarity, time-dependent covariance]
+    spectra: [power spectral density, cross-spectral density, spectral matrix, spectral estimation, time-series simulation]
+  signal-processing:
+    transforms: [DFT normalization, sampling, aliasing, Nyquist, window leakage, STFT, wavelets, Q-transform, time-frequency covariance]
+    estimation: [Welch PSD, median PSD, whitening, bandpass, causal filtering, zero-phase filtering, resampling, matched filtering, coherence]
+    localization: [wavelet frames, multiresolution analysis, uncertainty, time-frequency reassignment, synchrosqueezing, Wigner–Ville interference]
+    structures: [multichannel processing, time-frequency clusters, ridge detection, track integration]
+  statistical-detection:
+    sequential-and-sparse: [extremal index, interexceedance gaps, sparse mixtures, higher criticism, sequential stopping, adaptive cosine]
+    tests: [Neyman–Pearson lemma, likelihood ratio, GLRT, invariant tests, nuisance parameters, locally most powerful tests, minimax detection, Bayes detection]
+    composite: [uniformly most powerful tests, least-favorable distributions, robust location scores, influence functions, compound-Gaussian scatter, adaptive subspace GLRT]
+    selection: [random-field upcrossings, block maxima, generalized extreme value law, false discovery rate, rare-event calibration]
+    calibration: [subspace detection, adaptive detection, unknown covariance, CFAR, multiple comparisons, robustness, model misspecification]
+  network-analysis:
+    geometry: [whitened response, coherence, SVD, signal subspace, null stream, matrix rank, ill-conditioning, regularization, missing detectors]
+    inference: [coherent likelihood, incoherent energy, correlated noise, arbitrary polarizations, sky maximization, sky marginalization, two-detector identifiability, triangular configurations]
+  burst-searches:
+    algorithms: [excess power, coincidence, coherent reconstruction, constrained likelihood, wavelets, Bayesian signal-glitch inference, seedless clustering, stochastic tracks, unknown duration bandwidth and morphology]
+    pipelines: [coherent WaveBurst, Wavegraph, X-Pipeline, BayesWave, STAMP, PySTAMPAS, seedless clustering, signal plus glitch inference]
+    applications: [supernovae, magnetars, long-duration transients, glitch rejection, waveform overlap, sensitivity by morphology]
+  compact-binaries:
+    search: [matched-filter likelihood, template banks, mismatch, fitting factors, signal consistency, ranking, search backgrounds]
+    models: [waveform systematics, selection effects, reduced-order models, acceleration]
+  parameter-estimation:
+    inference: [identifiability, posterior calibration, likelihood curvature, waveform bias, sky localization, marginal uncertainty]
+  bayesian-inference:
+    models: [priors, evidence, Bayes factors, hierarchical inference, prior sensitivity, extrinsic marginalization, transdimensional inference]
+    computation: [nested sampling, Markov chain Monte Carlo, variational inference, simulation-based inference, posterior predictive checks]
+  continuous-waves:
+    search: [coherent and semicoherent accumulation, F-statistic, phase evolution, template placement]
+  stochastic-backgrounds:
+    inference: [cross-correlation, overlap reduction function, isotropic and anisotropic backgrounds, correlated noise, resolved and unresolved source populations]
+  machine-learning:
+    statistical-reliability: [split and weighted conformal, simulation-based calibration, latent score regression, label shift, positive-unlabelled risk, focal probability link]
+    models: [CNN, U-Net, autoencoder, transformer, weak supervision, self-supervision, equivariance, physics-informed learning, representation learning]
+    inference: [neural likelihoods, neural posteriors, anomaly detection, weak-signal recovery, morphology reconstruction, glitch discrimination, noise subtraction]
+    architectures: [residual and dilated convolution, receptive fields, attention, variational autoencoders, normalizing flows, diffusion models]
+    objectives: [contrastive learning, mixture labels, noisy-target denoising, class imbalance, dense segmentation, anomaly detection]
+    evaluation: [calibration, distribution shift, simulation-to-real transfer, uncertainty, leakage, rare-event performance]
+  noise-subtraction:
+    witnesses: [environmental coupling, auxiliary channels, seismometers, tiltmeters, sensor placement, witness safety, witness quality]
+    methods: [transfer-function estimation, Wiener filtering, adaptive filtering, multichannel regression, nonlinear subtraction, residual PSD, signal subtraction]
+    mechanisms: [glitch populations, seismic noise, Newtonian noise, quantum noise, spectral lines]
+  future-detectors:
+    instruments: [Einstein Telescope, Cosmic Explorer, LISA, triangular null channel, correlated environmental noise, duty cycle]
+    population: [confusion noise, overlapping signals, long observations, global inference, computational scaling]
+  scientific-validation:
+    design: [noise-only trials, injection campaigns, matched false-alarm rates, time-slide backgrounds, efficiency, uncertainty, ablations, distribution shift, real strain]
+    metrics: [false-alarm probability, false-alarm rate, sensitive distance, sensitive volume, sensitive spacetime volume, hrss, ROC, precision-recall, extreme tails]
+  cross-disciplinary:
+    detection: [matched subspace detectors, adaptive matched filter, Kelly detector, compound Gaussian noise, invariant detection, multichannel change detection]
+    inversion: [Tikhonov, truncated SVD, sparse reconstruction, compressed sensing, low-rank models, matrix and tensor factorization, convex and nonconvex optimization, variational methods]
+    random-matrices: [sample covariance, shrinkage, spiked covariance, spectral thresholds, robust principal component analysis]
+    tracks: [ridge extraction, Hough transform, Radon transform, dynamic programming, curvelets, path statistics, image segmentation, graph clustering, topology]
+    information: [Kullback–Leibler divergence, mutual information, entropy, Chernoff information, information geometry]
+    structure-estimation: [principal component pursuit, CP uniqueness, Tucker ambiguity, sparse dictionary identifiability, proximal shrinkage, posterior resolution]
+    phase-2b-transfer: [cosparse recovery, principal angles, certified randomized range finding, minimax risk reductions, stable principal component pursuit]

@@ -1,0 +1,36 @@
+{
+  "config_sha256": "bae8efb927c304e02b49c0f44866d0edcc3d73a90066601db97e5e71e13f9b8b",
+  "code_sha256": "4689a6d79cac0e67805a2a084edabad13de986d5550f3e606225f53970cd9ab6",
+  "python": "3.13.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "method": "exact enumeration and deterministic adaptive numerical quadrature",
+  "cases": [
+    {
+      "high_fraction": 0.25,
+      "alpha": 0.35,
+      "event_evidence": 0.14,
+      "high_posterior": 0.8928571428571428,
+      "incorrectly_corrected_posterior": 0.6756756756756757,
+      "count_conditioned_ordered_catalog": 0.24000000000000007,
+      "poisson_gamma_marginal": 0.026554217683618698,
+      "quadrature_error": 4.692253193569195e-14
+    },
+    {
+      "high_fraction": 0.75,
+      "alpha": 0.6500000000000001,
+      "event_evidence": 0.38,
+      "high_posterior": 0.9868421052631579,
+      "incorrectly_corrected_posterior": 0.9493670886075949,
+      "count_conditioned_ordered_catalog": 0.2428402366863904,
+      "poisson_gamma_marginal": 0.041527218086196284,
+      "quadrature_error": 6.695062250897405e-14
+    }
+  ],
+  "evidence_ratio": 0.368421052631579,
+  "posterior_odds": 0.12280701754385966,
+  "posterior_model_probability": 0.10937500000000001,
+  "phase_maximized_noise_tail": 0.0003354626279025119,
+  "fixed_phase_noise_tail": 3.167124183311986e-05,
+  "all_checks_passed": true
+}

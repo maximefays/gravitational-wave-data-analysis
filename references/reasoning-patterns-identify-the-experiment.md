@@ -1,0 +1,11 @@
+# Decompose the experiment before choosing a statistic
+
+Write one sentence naming the unit of observation and one sentence describing the random repetition. For a search that reports the loudest cluster in a week, the observation includes all data used to choose the cluster. A null law for one fixed pixel describes a different repetition. Draw the dataflow from detector output through whitening, fitting, sky search, vetoes and ranking. Mark everything learned from the scored observation.
+
+1. Write the two families of *observable* laws. Integrate latent variables only if a prior is part of the question. For example, a deterministic free waveform gives a profiled coherent projection; a Gaussian waveform prior gives a covariance change and a determinant penalty. A loss, prior or constraint needs a scientific interpretation.
+2. Try to make the two observational laws equal. For a fixed invertible two-detector tensor response with two free complex polarizations in one bin, any detector pair can be fitted. A particular glitch vector has a sky-conditional signal representation. This defeats deterministic signal-versus-glitch separation based on fit residual alone. Detection against a specified noise distribution can still have power.
+3. Identify the assumption that breaks the example. Adding a third independent measurement gives a null coordinate only if the rank remains two. A fixed polarization relation removes a signal degree of freedom, conditional on that relation. A waveform prior downweights some fits and changes the meaning of the inference. Compute what observations can falsify each new restriction.
+4. Predict what happens in an edge case. Vanishing signal, duplicate sensors, zero bandwidth, coincident classes or one training vector often distinguishes competing formulas without a simulation. Propagate units and check both the observed and nuisance dimensions.
+5. Give the result in terms the user requested. A theorem about optimality for simple hypotheses, a calibrated threshold for a searched bank, and a proposal requiring validation are different results. Record which experiment would change the conclusion.
+
+Worked entry points are NET-PROJ-001, NET-RANK-001, BAYES-GLITCH-001 and STAT-DECISION-001. [Chatterji et al., §§II–III](https://arxiv.org/abs/gr-qc/0605002v2)

@@ -1,0 +1,15 @@
+{
+  "seed": 2026121103,
+  "trial_count": 40000,
+  "averages_per_baseline_state": 32,
+  "batch_size": 500,
+  "pixel_powers": [0.16, 0.04],
+  "noise_auto_spectrum": 1.0,
+  "baseline_phase_radians": [0.0, 1.5707963267948966],
+  "relative_svd_cutoff": 1e-10,
+  "absolute_tolerance": 1e-10,
+  "max_pointwise_standard_errors": 5.0,
+  "design": "Two antipodal pixels with equal unit response magnitude and opposite baseline phases. One positive-frequency bin, two predetermined independent baseline states. Real sky powers in normalized one-sided spectral units. Each state averages independent products d1*d2.conj().",
+  "conditioning": "Known zero means, independent proper Gaussian Fourier vectors across cells and states. Known unit auto-noise and uncorrelated instrumental noise in the null calibration; fixed weights at this null for the injected ensemble. No search, positivity constraint, fitted noise or data-dependent rank.",
+  "uncertainty": "For each mean or centered second moment component, estimate its Monte Carlo SE from the standard deviation of its independent trial contributions. Record pointwise z errors with respect to the analytical prediction. No false-alarm threshold or event rate is estimated."
+}

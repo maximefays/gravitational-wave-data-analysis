@@ -1,0 +1,209 @@
+{
+  "all_passed": true,
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "sha256": {
+      "VAL-SUBSPACE-001.json": "4aaedcd3fa49d55e7b4c9fb14f36a379f2a06a97d33dccf7aaf6edc705a89d44",
+      "VAL-SUBSPACE-001.py": "cf42d21de94a8191abd623c3a696db4639dc6468c74be4b206b276c7f9dbffaa",
+      "gw_network.py": "b9ea64140224dbfa7de5bf33dabfa127957ce0398cb0119d9c7a261f872918db"
+    }
+  },
+  "one_sided_known_direction": [
+    {
+      "gaussian_tail": 0.15865525393145707,
+      "integrated": 0.15865525393145707,
+      "mean": 0.0,
+      "passed": true,
+      "printed_mixture_tail": 0.15865525393145558,
+      "quadrature_error": 3.499446678985174e-15,
+      "score_cut": 1.0
+    },
+    {
+      "gaussian_tail": 0.5,
+      "integrated": 0.5,
+      "mean": 1.0,
+      "passed": true,
+      "printed_mixture_tail": 0.43981307702123806,
+      "quadrature_error": 4.4462532819346724e-14,
+      "score_cut": 1.0
+    }
+  ],
+  "proper_complex": {
+    "added_rank": 1,
+    "degrees_of_freedom": [
+      2,
+      4
+    ],
+    "deterministic_checks": {
+      "known_axes": true,
+      "nested_gls": true,
+      "nuisance_rejection": true,
+      "wholly_confounded": true
+    },
+    "fixture": {
+      "added_energy": 5.000000000000002,
+      "gls_joint_residual": 6.0,
+      "gls_null_residual": 10.999999999999995,
+      "ignored_nuisance_energy": 1.9999999999999996,
+      "joint_residual": 6.0,
+      "nested_pure_nuisance_gain": 0.0,
+      "scaled_ratio": 1.6666666666666672,
+      "wholly_confounded_gain": 3.552713678800501e-15
+    },
+    "passed": true,
+    "residual_rank": 2,
+    "single_trial_tails": {
+      "injection_known_scale": {
+        "binomial_pvalue": 0.8727690539450135,
+        "count": 2617,
+        "exact_95_interval": [
+          0.04199620596988705,
+          0.045281453886350694
+        ],
+        "observed": 0.043616666666666665,
+        "passed": true,
+        "predicted": 0.043485402180763764,
+        "threshold": 9.210340371976182
+      },
+      "injection_unknown_scale": {
+        "binomial_pvalue": 0.25042485587982016,
+        "count": 1277,
+        "exact_95_interval": [
+          0.020143361290042502,
+          0.02246992988496848
+        ],
+        "observed": 0.021283333333333335,
+        "passed": true,
+        "predicted": 0.020615471725257625,
+        "threshold": 17.999999999999993
+      },
+      "misspecified_shape": {
+        "binomial_pvalue": 0.23866689218681064,
+        "count": 5765,
+        "exact_95_interval": [
+          0.09373648338515567,
+          0.09846933338208104
+        ],
+        "observed": 0.09608333333333334,
+        "passed": true,
+        "predicted": 0.09467455621301779,
+        "threshold": 17.999999999999993
+      },
+      "null_known_scale": {
+        "binomial_pvalue": 0.8696178214797986,
+        "count": 604,
+        "exact_95_interval": [
+          0.00928333648876329,
+          0.010897913537792583
+        ],
+        "observed": 0.010066666666666666,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 9.210340371976182
+      },
+      "null_unknown_scale": {
+        "binomial_pvalue": 0.4118042671257319,
+        "count": 620,
+        "exact_95_interval": [
+          0.009539587576578815,
+          0.011174961395788064
+        ],
+        "observed": 0.010333333333333333,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 17.999999999999993
+      }
+    }
+  },
+  "real": {
+    "added_rank": 1,
+    "degrees_of_freedom": [
+      1,
+      2
+    ],
+    "deterministic_checks": {
+      "known_axes": true,
+      "nested_gls": true,
+      "nuisance_rejection": true,
+      "wholly_confounded": true
+    },
+    "fixture": {
+      "added_energy": 1.0,
+      "gls_joint_residual": 5.0,
+      "gls_null_residual": 5.999999999999997,
+      "ignored_nuisance_energy": 1.9999999999999984,
+      "joint_residual": 5.0,
+      "nested_pure_nuisance_gain": 0.0,
+      "scaled_ratio": 0.4,
+      "wholly_confounded_gain": 0.0
+    },
+    "passed": true,
+    "residual_rank": 2,
+    "single_trial_tails": {
+      "injection_known_scale": {
+        "binomial_pvalue": 0.6087139502665887,
+        "count": 2021,
+        "exact_95_interval": [
+          0.03225401457814366,
+          0.035157983358593624
+        ],
+        "observed": 0.033683333333333336,
+        "passed": true,
+        "predicted": 0.033309462781715586,
+        "threshold": 6.634896601021216
+      },
+      "injection_unknown_scale": {
+        "binomial_pvalue": 0.5060476714022852,
+        "count": 898,
+        "exact_95_interval": [
+          0.014010307886425195,
+          0.01597034895152779
+        ],
+        "observed": 0.014966666666666666,
+        "passed": true,
+        "predicted": 0.015311446723971481,
+        "threshold": 98.50251256281398
+      },
+      "misspecified_shape": {
+        "binomial_pvalue": 0.9321858369348288,
+        "count": 2301,
+        "exact_95_interval": [
+          0.036827420515657946,
+          0.03991743657231659
+        ],
+        "observed": 0.03835,
+        "passed": true,
+        "predicted": 0.03829089572488943,
+        "threshold": 98.50251256281398
+      },
+      "null_known_scale": {
+        "binomial_pvalue": 0.934589504327945,
+        "count": 602,
+        "exact_95_interval": [
+          0.00925131504730719,
+          0.01086327263487669
+        ],
+        "observed": 0.010033333333333333,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 6.634896601021216
+      },
+      "null_unknown_scale": {
+        "binomial_pvalue": 0.47273342406540586,
+        "count": 582,
+        "exact_95_interval": [
+          0.008931226039185516,
+          0.01051673850651573
+        ],
+        "observed": 0.0097,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 98.50251256281398
+      }
+    }
+  }
+}

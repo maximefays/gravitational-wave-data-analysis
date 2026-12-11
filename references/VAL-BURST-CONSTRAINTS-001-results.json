@@ -1,0 +1,119 @@
+{
+  "all_passed": true,
+  "checks": {
+    "null_hard": {
+      "count": 234,
+      "interval_95": [
+        0.0020500515022906047,
+        0.0026593878163344484
+      ],
+      "passed": true,
+      "predicted": 0.0024065194588227604,
+      "threshold": 9.210340371976182,
+      "trials": 100000,
+      "two_sided_p": 0.6985395638418764
+    },
+    "null_soft": {
+      "count": 247,
+      "interval_95": [
+        0.0021718590004161788,
+        0.002797555985541305
+      ],
+      "passed": true,
+      "predicted": 0.00249321552749223,
+      "threshold": 9.210340371976182,
+      "trials": 100000,
+      "two_sided_p": 0.924202313745945
+    },
+    "null_unrestricted": {
+      "count": 988,
+      "interval_95": [
+        0.009276233980039007,
+        0.010512442471771995
+      ],
+      "passed": true,
+      "predicted": 0.010000000000000005,
+      "threshold": 9.210340371976182,
+      "trials": 100000,
+      "two_sided_p": 0.7147505496927964
+    },
+    "polarization_coordinates": {
+      "max_absolute_error": 2.220446049250313e-16,
+      "passed": true
+    },
+    "positive_rank_with_distinct_gains": {
+      "alignment_factor": 0.0625,
+      "hard": 1.0,
+      "passed": true,
+      "rank": 2,
+      "soft": 1.0625,
+      "unrestricted": 2.0
+    },
+    "sky_order": {
+      "maximum_at_one_sky": 9.0,
+      "passed": true,
+      "sky_by_pixel_gains": [
+        [
+          9.0,
+          0.0
+        ],
+        [
+          0.0,
+          4.0
+        ]
+      ],
+      "sum_of_pixel_maxima": 13.0
+    },
+    "source_ranking_reversal": {
+      "passed": true,
+      "penalized_at_optimum": [
+        4.0,
+        4.5
+      ],
+      "unpenalized_at_optimum": [
+        8.0,
+        4.5
+      ]
+    },
+    "variability_strength": {
+      "fits": [
+        {
+          "angular_error": 4.591756974647865e-10,
+          "log_gain": 0.6212678125181667,
+          "penalized": 0.5615528128088303,
+          "scale": 1.0,
+          "weak_fraction": 0.014928749927334053
+        },
+        {
+          "angular_error": 1.8367050103051952e-09,
+          "log_gain": 15.761140001162653,
+          "penalized": 14.246211251235321,
+          "scale": 4.0,
+          "weak_fraction": 0.37873218748183346
+        }
+      ],
+      "passed": true
+    },
+    "waveform_from_regulated_gain": {
+      "original_functional": 0.2,
+      "paper_waveform": 0.4222912360003365,
+      "passed": true,
+      "ridge_amplitude": 0.8,
+      "target_gain": 0.2,
+      "weak_weight": 0.2
+    }
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "seed": 2026121114,
+    "sha256": {
+      "VAL-BURST-CONSTRAINTS-001.json": "9e7019bacc653dd860f22206e75c90ed8b5b37737f821a503bc995fa124926d5",
+      "VAL-BURST-CONSTRAINTS-001.py": "715e9e7e1b3dbeaacfd7652eab113b21a7595497dbd7e3a3076062a8fa07e63b",
+      "burst_constraints.py": "4bfbc7a8ccffd20e0e6eeedb16473b857b2c8a588da1bd44b316d510ee1461db"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# From one network coefficient to a catalog of selected candidates
+
+Consider reporting the loudest reconstructed burst from a day of changing detector configurations, after searching sky direction and a time–frequency bank. Four familiar calculations answer four different probability questions. Tracking how the random variables and decisions change prevents single-trial identities from being reused as catalog probabilities.
+
+## Fixed response and known metric
+
+At a fixed time, frequency, sky and active detector set, suppose \(x\sim\mathcal{CN}(0,I_D)\) with deterministic rank-\(r\) projector \(P\). The survival function of \(E=x^HPx\) is \(e^{-e}\sum_{j=0}^{r-1}e^j/j!\) at threshold \(e\ge0\), for integer \(r\ge1\). This fixes the rank and the independently specified covariance. If a third detector drops out, the local rank can stay two but the null rank falls from one to zero. A threshold on null consistency then has a qualitatively different meaning. Time-dependent masks selected using the same data also change the conditional distribution.
+
+## Shared search over directions
+
+For two skies acting on the same proper complex vector, \(E_i=x^HP_i x\). Gaussian fourth moments give \(\operatorname{Cov}(E_1,E_2)=\mathrm{tr}(P_1P_2)\), which equals the sum of squared cosines of their principal angles. Thus \(P_1=P_2\) gives an unchanged maximum; orthogonal response spaces give independent scores under the stipulated noise. Two rank-two projections in three complex detector dimensions share at least one dimension and cannot be independent. Their maximum's null law depends on overlap, not just the number of grid points. Maximizing over sky separately at every pixel also differs from finding one direction for all of a candidate's pixels. A calibration must use the actual selection and event construction. [Chatterji et al., Secs. II–III](https://arxiv.org/abs/gr-qc/0605002v2) · [Fairhurst](https://arxiv.org/abs/1712.04724v1)
+
+## Off-source trials and backgrounds
+
+A common random covariance fit induces dependence even across independent primary noise columns: their powers can be conditionally independent given the shared fit but correlated after averaging over it. Similarly, time shifts reuse whole single-site trigger lists. With all circular shifts the average number of bin coincidences is exactly the product of observed marginal counts divided by number of bins. Increasing shift count refines pair comparisons within the observed noise realization while retaining uncertainty in the marginal rates. A model for those uncertainties is needed to interpret pooled exposure. Simultaneous correlated environmental glitches may be absent from every large slide. Changing detector-state mixture between zero lag and shifted data can bias the entire calibration. [Wąs et al., Sec. 3](https://arxiv.org/abs/0906.2120v2)
+
+## Catalog and physical interpretation
+
+Suppose the selected candidate process in each state \(a\) is genuinely Poisson, with calibrated mean number \(\nu_a(t)\) above score \(t\). Independent disjoint-state counts then give total-noise maximum exceedance probability \(1-\exp[-\sum_a\nu_a(t)]\). Once counts cluster or the intensity is random, average the no-event probability under the full process; inserting the mean of a random intensity into this formula generally gives a different answer. For example, intervals equally likely to have zero or two expected events have no-event probability \((1+e^{-2})/2\), compared with \(e^{-1}\) if average intensity is inserted. Calibrating states that occur with different live-time fractions also changes aggregate FAR.
+
+Event membership asks a different question. At specified score and detector state, foreground and background intensities enter their local density ratio, and a population-averaged detection efficiency enters the foreground count. A catalog of already thresholded events cannot supply that efficiency without modeling missing sources. It is possible to reduce single-bin noise tails while increasing a search's total FAR by adding many distinct directions, and to improve recovery for one source population while reducing population-integrated sensitivity for another. [Cannon et al., Secs. III–V](https://arxiv.org/abs/1504.04632v1)
+
+**Research use.** Starting from a claimed rate, write its exposure unit, the random data retained, each estimated parameter, the conditioning on detector state, and the decision that defines one event. Work backward until each probability is associated with the experiment in which it was derived. Relevant entries are NET-PROJ-001, STAT-TRIALS-001, STAT-ACE-001, BURST-SLIDES-001, CBC-SUBSETRANK-001 and CBC-MARKRATE-001.

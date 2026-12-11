@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Gravitational-wave data analysis knowledge base and Agent Skill
+message: "If this release materially informed your analysis, please cite this software and the original scientific sources. See ATTRIBUTION.md for acknowledgement and collaboration guidance."
+type: software
+authors:
+  - family-names: Fays
+    given-names: Maxime
+    affiliation: ULiège
+    orcid: "https://orcid.org/0000-0002-4390-9746"
+    email: maxime.fays@ligo.org
+version: "3.1"
+date-released: "2026-12-11"

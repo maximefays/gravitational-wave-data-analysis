@@ -1,0 +1,43 @@
+{
+  "all_passed": true,
+  "checks": {
+    "signed_H0": {
+      "ks_distance": 0.00471848308927586,
+      "mean": 0.006048908417361654,
+      "passed": true,
+      "target_mean": 0.0
+    },
+    "signed_H1": {
+      "ks_distance": 0.004718483089275749,
+      "mean": 2.256048908417361,
+      "passed": true,
+      "target_mean": 2.25
+    },
+    "twice_F_H0": {
+      "ks_distance": 0.004473029638068948,
+      "mean": 1.9927523638144709,
+      "passed": true,
+      "target_mean": 2.0
+    },
+    "twice_F_H1": {
+      "ks_distance": 0.004575524911075157,
+      "mean": 7.082472451692596,
+      "passed": true,
+      "target_mean": 7.0625
+    }
+  },
+  "dkw_bound": 0.012847494926078083,
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "sha256": {
+      "VAL-MATCH-001.json": "1e24d3b29fc27ab05524876441f89ac2a839f065d33d43d7b2b49d400a1b50dd",
+      "VAL-MATCH-001.py": "da2a26e11799f1cb7c502b872586e75b9ef18eaff950f352474397c51328a6aa",
+      "gw_matched.py": "245c53a6eb94a7212420ca01a52400d84eb9cf255c71c2e21bde197d287c5a45"
+    }
+  },
+  "rank": 2
+}

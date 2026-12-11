@@ -1,0 +1,88 @@
+{
+  "all_passed": true,
+  "arxiv_v1_eq_2_21": {
+    "factor_two_verified": true,
+    "normalized_mass": 1.0,
+    "printed_mass": 2.0,
+    "printed_unit_mass_check": false,
+    "quadrature_error": 4.243389038806102e-11,
+    "real_dimension": 6,
+    "signal_amplitude": 0
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "seed": 2026121103,
+    "sha256": {
+      "VAL-BURST-POWER-001.json": "4c3e6b18b036150524239a3ce819f0f3db796bb0f8100b919082389b6e4c4cbd",
+      "VAL-BURST-POWER-001.py": "7639d86316a136eefae2122199c429fd250070db5e08445555761dc5ab0fa71a",
+      "gw_matched.py": "245c53a6eb94a7212420ca01a52400d84eb9cf255c71c2e21bde197d287c5a45"
+    }
+  },
+  "fixed_design": {
+    "dimension": 6,
+    "in_tile_snr2": 9.999999999999996,
+    "off_tile_snr2": 2.5680655236620414e-29,
+    "passed": true,
+    "svd_rank": 6,
+    "template_count": 7,
+    "two_f_with_outside_tone": 10.000000000000007
+  },
+  "tail_checks": {
+    "fixed_null": {
+      "count": 776,
+      "draws": 80000,
+      "exact_95": [
+        0.00903241591938809,
+        0.010403491445193308
+      ],
+      "exact_pvalue": 0.40368647856128514,
+      "measured": 0.0097,
+      "passed": true,
+      "predicted": 0.01,
+      "threshold": 16.81189382977093
+    },
+    "fixed_signal": {
+      "count": 32294,
+      "draws": 80000,
+      "exact_95": [
+        0.4002724378801721,
+        0.4070845488339159
+      ],
+      "exact_pvalue": 0.2849298020966533,
+      "measured": 0.403675,
+      "passed": true,
+      "predicted": 0.4055364364295658,
+      "threshold": 16.81189382977093
+    },
+    "two_tiles_search_cut": {
+      "count": 783,
+      "draws": 80000,
+      "exact_95": [
+        0.00911688626439003,
+        0.010494012790694432
+      ],
+      "exact_pvalue": 0.5576776161028998,
+      "measured": 0.0097875,
+      "passed": true,
+      "predicted": 0.01,
+      "threshold": 18.54136601604195
+    },
+    "two_tiles_single_cut": {
+      "count": 1579,
+      "draws": 80000,
+      "exact_95": [
+        0.01878482138758577,
+        0.02072522663309791
+      ],
+      "exact_pvalue": 0.7516667522471085,
+      "measured": 0.0197375,
+      "passed": true,
+      "predicted": 0.01990000000000003,
+      "threshold": 16.81189382977093
+    }
+  }
+}

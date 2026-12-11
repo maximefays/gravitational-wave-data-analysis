@@ -1,0 +1,18 @@
+{
+  "real_marginal": {
+    "pixels_per_detector": 2,
+    "detector_noise_variance": 1.0,
+    "shared_signal_variance": 1.0,
+    "quadrature_tolerance": 1e-12
+  },
+  "complex_metric": {
+    "delta_f_hz": 0.25,
+    "detector_2_coupling_real": 1.0,
+    "detector_2_coupling_imag": 1.0,
+    "x_real": [1.0, 0.0], "x_imag": [0.0, 0.0],
+    "y_real": [0.0, 1.0], "y_imag": [0.0, 2.0]
+  },
+  "absolute_tolerance": 1e-10,
+  "seed": null,
+  "sampling": "Deterministic Gaussian integration and one fixed interior-frequency bilinear product. Zero draws, no training, parameter search or selection."
+}

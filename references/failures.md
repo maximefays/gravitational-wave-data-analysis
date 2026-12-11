@@ -1,0 +1,33 @@
+# Failure catalogue
+
+- [A prior sampler passes a parameter-rank check while discarding all measurements](FAIL-PRIOR-RANK-001.md). Ranks averaged across simulated datasets can be uniform under a completely unresponsive inference algorithm.
+- [Treating taper-normalized neighboring powers as independent](FAIL-DSP-001.md). Unit mean per-bin power can coexist with substantial correlation between neighboring bins, invalidating independent-bin power tails.
+- [Reversing the cross-spectrum phase in a network likelihood](FAIL-CSD-001.md). A transpose of a complex Hermitian spectral matrix can pass every positivity check while assigning a different likelihood to the same detector residual.
+- [An almost invisible polarization destabilizes reconstruction](FAIL-RECON-001.md). Weak singular responses amplify polarization uncertainty even when the network-space fitted signal remains bounded.
+- [Pairing a selected likelihood with an intrinsic prior](FAIL-BAYES-001.md). Dividing the event likelihood by its detection probability while retaining an intrinsic prior biases single-event parameter inference.
+- [Perfect coherence with a late witness](FAIL-CAUSAL-WITNESS-001.md). A retrospective frequency-domain subtraction can recover every sample while the best live predictor recovers none.
+- [Perfect fitted witness coherence forced by residual dimension](FAIL-CCA-SATURATION-001.md). Maximizing sample canonical correlation produces exactly unit roots under a clean independent-block null when fitted spaces must intersect.
+- [Reversing the source-to-detector mass transformation](FAIL-CHIRPMASS-001.md). Interpreting observer-frame phasing as a source-frame mass assigns the wrong intrinsic scale and misconditions a population prior.
+- [Applying a raw cluster-power cutoff to summed excess](FAIL-CLUSTER-SHIFT-001.md). A size-dependent threshold shift changes the probability of retaining even a one-pixel noise component.
+- [High importance-sampling efficiency with a missing posterior mode](FAIL-ML-SUPPORT-001.md). All realized weights can be identical even when the flow omits half the target evidence.
+- [Inferring the full noise covariance from a clean null channel](FAIL-NULLCOV-001.md). A signal-free triangular sum constrains only the action of the noise covariance on one vector.
+- [Inferring an unpolarized burst by averaging opposite helicities](FAIL-POLAVERAGE-001.md). Positive and negative circular polarization can cancel in a band even with exact two-polarization reconstruction.
+- [Applying a clean detector likelihood to a diffusion-corrupted waveform](FAIL-CLEAN-GUIDE-001.md). Guidance at an intermediate noise level must account for the uncertainty of the clean waveform given the artificial latent.
+- [Finite PSD training inflates a nominal exponential tail](FAIL-COV-001.md). A known-variance noise model underestimates the tail when a proper complex sample is divided by a noisy independent variance estimate.
+- [Applying a fixed-response tail after maximization](FAIL-TRIALS-001.md). Even two independent rank-one directions nearly double the false-alarm probability at a low single-trial threshold.
+- [Counting two members of a conjugate pair as independent](FAIL-FFT-DOF-001.md). A real strain channel contributes one independent complex interior bin for each positive and negative frequency pair.
+- [A saturated response accepts any glitch](FAIL-NET-RANK-001.md). A full row-rank two-site tensor response fits arbitrary site data exactly.
+- [Ignoring the gap to a measured operator's null space](FAIL-GRAM-ENDPOINT-001.md). An artificial endpoint in a singular-vector perturbation bound can conceal complete rotation into the null space.
+- [A covariance fit containing the candidate can cap its coherent gain](FAIL-ADAPT-001.md). Including the scored vector in a K-vector sample covariance bounds the rank-one gain by K and changes its finite-sample threshold.
+- [A penalty assigns a transient to a component with no physical identification](FAIL-INV-001.md). Low rank, sparsity and dictionary membership can describe the same observed signal.
+- [Projecting onto a signal before removing fitted interference](FAIL-SUBSPACE-001.md). A signal-only projection can assign detection significance to a mean that the null model can fit exactly.
+- [Repeated glitches in one direction defeat a radial shape estimator](FAIL-SCATTER-001.md). Downweighting large radii leaves angular contamination in every sample that points along the same network vector.
+- [Duplicated sky solutions overcount high excursions](FAIL-EXTREME-001.md). A high-threshold field can produce two topologically isolated peaks for one random event, doubling an Euler-characteristic tail estimate.
+- [Treating optimized terminal tracks as independent fixed paths](FAIL-SHARED-PREFIX-001.md). Maximization over shared predecessor scores can couple endpoints even for independent emission cells.
+- [Unit magnitude coherence from a single pair of complex coefficients](FAIL-TFCOH-001.md). The normalized outer product of one nonzero multichannel observation reports perfect pairwise magnitude coherence for every input.
+- [Testing an approximate range on the sketch that created it](FAIL-SKETCH-PROBE-001.md). Training probes certify zero residual by construction for any matrix, including matrices with large unretained directions.
+- [A linearly polarized burst can fit both three-site timing mirrors exactly](FAIL-MIRROR-001.md). Even with exact arrival delays and two full-rank responses, a burst confined to the line common to both detector response planes leaves both source directions admissible.
+- [A scale-invariant filter can have a fifty-percent background at a nominal one-percent cut](FAIL-ADAPT-SHAPE-001.md). Unequal perturbations to primary channel variances distort the angular null even with ideal secondary training.
+- [Fitting a predictive numerator on the sample it scores](FAIL-ADAPTIVE-NUMERATOR-001.md). An in-sample unit-normal predictive fit can produce an infinite null mean for a nominal e-value.
+- [Multiplying marginalized detector likelihoods redraws the waveform at each site](FAIL-INDEPENDENT-LATENTS-001.md). Single-channel predictive distributions can all be correct while the network ranking loses its ability to distinguish common and differential modes.
+- [Perfect marginal p-values can manufacture an aggregate detection](FAIL-REPEATED-PVALUES-001.md). Replicating one calibrated p-value across n pixels inflates the variance of a tail count by n relative to its assumed binomial variance.

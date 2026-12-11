@@ -1,0 +1,21 @@
+{
+  "design": "Fixed real matched-filter quadrature and one complex spectral bin. Three independent synthetic controls, no sky or frequency optimization, no detection cut.",
+  "amplitude_prior_sd": 2.0,
+  "common_pulse_data": [3.0, 3.0],
+  "opposite_pulse_data": [3.0, -3.0],
+  "seismic_correlation_imag": 0.6,
+  "coefficient_scale": "Synthetic seismic coefficients with unit autospectrum. Transfer magnitudes are unity in normalized units.",
+  "simulations": 80000,
+  "seed": 2026121110,
+  "limit_mc_se": 5.0,
+  "test_frequency_hz": 3.0,
+  "arm_metres": 10000.0,
+  "bulk_density_kg_m3": 2800.0,
+  "compressional_fraction": 0.3333333333333333,
+  "one_mass_displacement_csd_m2_per_hz": 1e-18,
+  "gravitational_constant_si": 6.67430e-11,
+  "witness_x_wavelengths": [0.30, -0.28],
+  "witness_amplitude_snr": 10.0,
+  "plane_wave_azimuth_samples": 1024,
+  "absolute_tolerance": 1e-10
+}

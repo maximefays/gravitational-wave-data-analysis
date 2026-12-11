@@ -1,0 +1,5 @@
+# The second law in the minimax saddle inequality
+
+Fauß, Zoubir & Poor, arXiv v1 p. 6 Eq. (14), evaluate risk over pairs of admissible laws. In Eq. (15) the first risk expression uses \((\mathbb P_0,\mathbb P_0)\). Both the v1 PDF and its TeX source repeat the null distribution. The quantifier immediately following the equation ranges over \((\mathbb P_0,\mathbb P_1)\). [Versioned source, p. 6](https://arxiv.org/pdf/2105.09836v1#page=6)
+
+Take one binary observation. Under the null it is always 0, under the alternative always 1. Let each uncertainty set contain only its own specified distribution and let both error costs and prior odds be equal. The test that reports the observed bit has zero risk for the admissible pair. Substituting the null law for both hypotheses gives risk \(1/2\), so the printed first inequality would require \(1/2\le0\). Replacing its second argument by \(\mathbb P_1\) recovers the saddle inequality of the preceding optimization. This example concerns the v1 display. The journal typesetting has not been collated. [Minimax decision criterion](https://doi.org/10.1109/TSP.2021.3061298)

@@ -1,0 +1,15 @@
+{
+  "sample_rate_hz": 128,
+  "samples": 32,
+  "bins_half_open": [2, 5],
+  "comparison_bins_half_open": [6, 9],
+  "noise_sample_variance": 1,
+  "signal_bin": 3,
+  "off_tile_signal_bin": 12,
+  "projected_squared_snr": 10,
+  "target_fap": 0.01,
+  "draws": 80000,
+  "seed": 2026121103,
+  "batch_size": 1024,
+  "minimum_binomial_pvalue": 0.00001
+}

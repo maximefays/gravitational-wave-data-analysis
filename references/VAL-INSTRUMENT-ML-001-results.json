@@ -1,0 +1,133 @@
+{
+  "all_passed": true,
+  "checks": {
+    "morphology": {
+      "favoured_gate_and_score": {
+        "hits": 53665,
+        "mc_se": 0.0015764208760554695,
+        "passed": true,
+        "predicted": 0.5385969189657754,
+        "probability": 0.53665,
+        "total": 100000,
+        "wilson_95": [
+          0.5335580124774452,
+          0.5397391718414023
+        ]
+      },
+      "favoured_score": {
+        "hits": 36990,
+        "mc_se": 0.0015285176589672563,
+        "passed": true,
+        "predicted": 0.37208058543549444,
+        "probability": 0.3699,
+        "total": 100000,
+        "wilson_95": [
+          0.36691282068060077,
+          0.3728971744112934
+        ]
+      },
+      "noise_gate_and_score": {
+        "hits": 1026,
+        "mc_se": 0.0003146426544510455,
+        "passed": true,
+        "predicted": 0.010000000000000004,
+        "probability": 0.01026,
+        "total": 100000,
+        "wilson_95": [
+          0.009653969428076243,
+          0.010903655447436593
+        ]
+      },
+      "noise_score": {
+        "hits": 1033,
+        "mc_se": 0.0003146426544510455,
+        "passed": true,
+        "predicted": 0.01,
+        "probability": 0.01033,
+        "total": 100000,
+        "wilson_95": [
+          0.009721862989819195,
+          0.010975756507857879
+        ]
+      },
+      "unfavoured_gate_and_score": {
+        "hits": 6003,
+        "mc_se": 0.0007500852321588423,
+        "passed": true,
+        "predicted": 0.05984410210730839,
+        "probability": 0.06003,
+        "total": 100000,
+        "wilson_95": [
+          0.05857455580286098,
+          0.06151924543142535
+        ]
+      },
+      "unfavoured_score": {
+        "hits": 37236,
+        "mc_se": 0.0015285176589672563,
+        "passed": true,
+        "predicted": 0.37208058543549444,
+        "probability": 0.37236,
+        "total": 100000,
+        "wilson_95": [
+          0.3693686592473249,
+          0.3753611468520553
+        ]
+      }
+    },
+    "readout": {
+      "complex_feedback": {
+        "delay_degrees": 5.76,
+        "displacement_m": 3.9945e-18,
+        "fractional_complex_error": 0.10048863635953911,
+        "passed": true,
+        "recovered_strain_real": 1e-21,
+        "residual_only_amplitude_fraction": 0.12527342176028947
+      }
+    },
+    "subtraction": {
+      "1": {
+        "coefficients": [
+          1.0076818714328575,
+          0.0
+        ],
+        "mc_se": 0.005704394273890137,
+        "measured_mse": 0.7409933491388033,
+        "passed": true,
+        "predicted_mse": 0.730059011148711
+      },
+      "2": {
+        "coefficients": [
+          1.0024020549472026,
+          0.8016333361183552
+        ],
+        "mc_se": 0.0007031909218505825,
+        "measured_mse": 0.08997782749389509,
+        "passed": true,
+        "predicted_mse": 0.0900084376548449
+      },
+      "injection_0.0": {
+        "passed": true,
+        "predicted_response": 1.0,
+        "response": 1.0
+      },
+      "injection_0.2": {
+        "passed": true,
+        "predicted_response": 0.6391929217868884,
+        "response": 0.6391929217868885
+      }
+    }
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "seed": 20261211,
+    "sha256": {
+      "VAL-INSTRUMENT-ML-001.json": "9a84b6774cfbe4023eea9d16601d76978508bd53d30631ca60573b9cf9bd1c3b",
+      "VAL-INSTRUMENT-ML-001.py": "5913e1fa65d7d4964bcab812935f1c5fd10a2cb4fa5ec7e989c03b4209a9e1ae"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# Transfer a result by matching experiments
+
+Translate the source theorem into a probability statement with quantifiers. For example, a fixed-direction radar test may be CFAR for *each* positive definite noise covariance after averaging over fresh independent homogeneous training. This does not give the same conditional probability for *each realized covariance estimate*. Write out that inner conditional probability before transferring the claim to a detector network.
+
+Match the observation type, real or complex convention, training design, nuisance group, and objective. For a statistic invariant under scaling, rescale only the primary observation and hold the training scatter fixed. If the statistic changes, a common-scale invariance did not address heterogeneity. Rotate the covariance eigenvectors next. A scale-invariant residual magnitude can still depend on covariance shape. These perturbations can be handled symbolically on a diagonal two-channel example.
+
+Construct a witness to any proposed strict improvement. Can two inputs yield identical proposed summaries but different full likelihood ratios? Can a rare class have zero efficiency although an average improves? Can the same smooth waveform fit two sky directions? If the new proposal appears to exceed an information bound, check whether it gained a witness channel, a new prior, reduced losses on one population, or calibrated on a different outer search.
+
+Finally classify the transfer. Record an exact identity if models and assumptions match, a limiting approximation with its scaling assumptions, or a conjecture with a specified disconfirming example. If the uncertainty is empirical, record the matched null and alternative designs needed to resolve it. A theoretical task can end at this step. STAT-KELLY-001, PROB-ADAPT-001, STAT-INFO-001 and INV-REG-001 offer worked comparisons. [Adaptive detector review and conditions](https://doi.org/10.1007/s11432-020-3211-8)

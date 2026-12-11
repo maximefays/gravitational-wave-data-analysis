@@ -1,0 +1,17 @@
+{
+  "seed": 20261211,
+  "arm_metres": 3994.5,
+  "strain": 1e-21,
+  "frequency_hz": 1000,
+  "timing_offset_seconds": 0.000016,
+  "trials_per_population": 100000,
+  "noise_acceptance": 0.01,
+  "morphology_gate_probabilities": {"noise": 0.25, "favoured": 0.9, "unfavoured": 0.1},
+  "signal_score_mean": 2.0,
+  "carrier_coupling": 1.0,
+  "modulation_coupling": 0.8,
+  "irreducible_noise_sd": 0.3,
+  "block_samples": 256,
+  "blocks_per_epoch": 128,
+  "witness_signal_coupling": 0.2
+}

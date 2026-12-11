@@ -1,0 +1,93 @@
+{
+  "all_passed": true,
+  "reproduction": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "sha256": {
+      "VAL-NET-001.json": "6c9c6c7e9637148effa36143d7e086c7b3964b65861e93ac3d0aa49d2d00141d",
+      "check_network.py": "476a1134c8113b26115999a398743b3a37bba0266572a82bdd2d00faa510cb81",
+      "gw_network.py": "b9ea64140224dbfa7de5bf33dabfa127957ce0398cb0119d9c7a261f872918db"
+    }
+  },
+  "results": {
+    "eq44_single_site": {
+      "independent_formula": 5.0,
+      "passed": true,
+      "preprint_formula": 0.5,
+      "variance": 5.038608420018696,
+      "variance_se_batches": 0.03452347648295243
+    },
+    "max_two_orthogonal": {
+      "count": 1250,
+      "exact_95_interval": [
+        0.01970539468806888,
+        0.022007944929171568
+      ],
+      "expected": 0.01990000000000003,
+      "n": 60000,
+      "observed": 0.020833333333333332,
+      "passed": true
+    },
+    "null_H0": {
+      "analytic_mean": 2,
+      "dkw_bound": 0.009084550783489576,
+      "dof": 2,
+      "empirical_mean": 2.0042160545791288,
+      "ks_distance": 0.004254574081549112,
+      "noncentrality": 0,
+      "passed": true
+    },
+    "null_H1": {
+      "analytic_mean": 2,
+      "dkw_bound": 0.009084550783489576,
+      "dof": 2,
+      "empirical_mean": 2.0042160545791288,
+      "ks_distance": 0.004254574081549334,
+      "noncentrality": 0,
+      "passed": true
+    },
+    "one_fixed_subspace": {
+      "count": 634,
+      "exact_95_interval": [
+        0.009763920354563329,
+        0.011417265461988197
+      ],
+      "expected": 0.01,
+      "n": 60000,
+      "observed": 0.010566666666666667,
+      "passed": true
+    },
+    "plug_in_variance": {
+      "count": 2765,
+      "exact_95_interval": [
+        0.04441934555184512,
+        0.04779140043620614
+      ],
+      "expected": 0.04668766025127942,
+      "n": 60000,
+      "observed": 0.04608333333333333,
+      "passed": true
+    },
+    "signal_H0": {
+      "analytic_mean": 4,
+      "dkw_bound": 0.009084550783489576,
+      "dof": 4,
+      "empirical_mean": 4.011691490493272,
+      "ks_distance": 0.0033807609430183405,
+      "noncentrality": 0,
+      "passed": true
+    },
+    "signal_H1": {
+      "analytic_mean": 9.860977405857742,
+      "dkw_bound": 0.009084550783489576,
+      "dof": 4,
+      "empirical_mean": 9.900623762543743,
+      "ks_distance": 0.004982588244971997,
+      "noncentrality": 5.860977405857742,
+      "passed": true
+    }
+  }
+}

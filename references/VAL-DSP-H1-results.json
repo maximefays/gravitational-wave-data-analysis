@@ -1,0 +1,22 @@
+{
+  "environment": {
+    "h5py": "3.16.0",
+    "numpy": "2.5.5",
+    "python": "3.13.3",
+    "sha256": {
+      "VAL-DSP-H1.json": "64163b6073d0bb55a2bc1d269456af02600761a8cb99fff88db858d61c1a8ba9",
+      "VAL-DSP-H1.py": "c9eae51dcf7d481807e4034a7b499d513f6b9e08817e5f524b847c63cb631eb9",
+      "gw_spectral.py": "e659ad90f11620315c073fdd4df35cdd528087d492302ca5c6f53f785c4b2035"
+    }
+  },
+  "result": {
+    "held_out_mean_psd_ratio": 1.3034139963237052,
+    "held_out_median_psd_ratio": 0.7993601825806624,
+    "integrated_held_out_band_power_strain_squared": 2.037058586929746e-43,
+    "parsed_dq": true,
+    "parseval_relative_error": 2.220446049250313e-16,
+    "samples": 131072,
+    "selected_bins": 1040,
+    "training_segments": 5
+  }
+}

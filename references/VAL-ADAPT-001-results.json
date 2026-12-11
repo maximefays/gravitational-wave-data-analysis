@@ -1,0 +1,543 @@
+{
+  "all_passed": true,
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": "PCG64",
+    "scipy": "1.18.1",
+    "seed": 2026121101,
+    "sha256": {
+      "VAL-ADAPT-001.json": "a2442d89fa61778cd15619d1d34b8fc431d197594691b4e665ef4a4c1e540d72",
+      "VAL-ADAPT-001.py": "f388a9a2825595bed3dbb8feb97d52a1ebe2b37197d94bac561c6efc2456256f",
+      "VAL-CIREDDU-001.json": "7cee6799f1718694d453beb904bef9d190b57bd0d762ca3047df7a991124f64a",
+      "adapt001.py": "74e87eba4f6e15f38cd3dba452bb7ebce6dc13b2a2bae624b91f9e88fd8734a9",
+      "gw_network.py": "b9ea64140224dbfa7de5bf33dabfa127957ce0398cb0119d9c7a261f872918db"
+    }
+  },
+  "fixture": {
+    "cireddu_gain": 2.9999999999999996,
+    "off_and_inclusive_oracle": [
+      1.6875,
+      0.7500000000000004
+    ],
+    "passed": true,
+    "scm_oracle_absolute_errors": [
+      1.3322676295501878e-15,
+      1.1102230246251565e-16
+    ],
+    "transposed_gain": 0.3333333333333333
+  },
+  "passed_checks": 37,
+  "total_checks": 37,
+  "training_sizes": {
+    "3": {
+      "inclusive": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009227773218858976,
+            0.010460906923561157
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 983,
+          "fraction": 0.00983,
+          "passed": true,
+          "predictive_pvalue": 0.7178702502189804,
+          "threshold": 2.6958558657648846,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.19799785099494577,
+          "conditional_exact_95": [
+            0.008995218277926197,
+            0.010213479664558274
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 959,
+          "fraction": 0.00959,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 2.7
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 1.0,
+          "conditional_exact_95": [
+            0.0,
+            3.68881141579242e-05
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 0,
+          "fraction": 0.0,
+          "passed": true,
+          "predicted": 0.0,
+          "threshold": 4.605170185988091
+        }
+      },
+      "inclusive_support": {
+        "observed_maximum": 2.9944347056975706,
+        "passed": true,
+        "upper_bound": 3
+      },
+      "known": {
+        "binomial_pvalue": 0.9114317100572409,
+        "conditional_exact_95": [
+          0.00935377951521026,
+          0.010594891043955256
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 996,
+        "fraction": 0.00996,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 4.605170185988091
+      },
+      "off_source": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009247157040838727,
+            0.01048152162461985
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 985,
+          "fraction": 0.00985,
+          "passed": true,
+          "predictive_pvalue": 0.751992355517569,
+          "threshold": 43.343050794238955,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.9619783095861476,
+          "conditional_exact_95": [
+            0.009373167486537924,
+            0.010615501601807594
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 998,
+          "fraction": 0.00998,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 42.98061934548424
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.04558571573577014,
+          "conditional_exact_95": [
+            0.22707584295026406,
+            0.23229984439062557
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 22968,
+          "fraction": 0.22968,
+          "passed": true,
+          "predicted": 0.23235296420398802,
+          "threshold": 4.605170185988091
+        }
+      },
+      "scalar_ratio": {
+        "binomial_pvalue": 0.7147505496928348,
+        "conditional_exact_95": [
+          0.009276233980039007,
+          0.010512442471771995
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 988,
+        "fraction": 0.00988,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 98.99999999999991
+      }
+    },
+    "8": {
+      "inclusive": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009392556089098517,
+            0.010636111529354269
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1000,
+          "fraction": 0.01,
+          "passed": true,
+          "predictive_pvalue": 1.0,
+          "threshold": 3.8594417900294946,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.9240337363410694,
+          "conditional_exact_95": [
+            0.009421640172404303,
+            0.010667025242937873
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1003,
+          "fraction": 0.01003,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 3.8564202566150305
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.2031504225354287,
+          "conditional_exact_95": [
+            0.002369071125933056,
+            0.0030203071584938663
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 268,
+          "fraction": 0.00268,
+          "passed": true,
+          "predicted": 0.002477970569838879,
+          "threshold": 4.605170185988091
+        }
+      },
+      "inclusive_support": {
+        "observed_maximum": 6.926704787993161,
+        "passed": true,
+        "upper_bound": 8
+      },
+      "known": {
+        "binomial_pvalue": 0.25918076969075804,
+        "conditional_exact_95": [
+          0.009043659388030832,
+          0.010265034834246128
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 964,
+        "fraction": 0.00964,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 4.605170185988091
+      },
+      "off_source": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009421640172404303,
+            0.010667025242937873
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1003,
+          "fraction": 0.01003,
+          "passed": true,
+          "predictive_pvalue": 0.946455101513324,
+          "threshold": 8.666557314628621,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.8988307511870679,
+          "conditional_exact_95": [
+            0.009431335180431785,
+            0.010677329500998815
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1004,
+          "fraction": 0.01004,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 8.661573623486012
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.4453389258979298,
+          "conditional_exact_95": [
+            0.05618357834327652,
+            0.05908214638826591
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 5762,
+          "fraction": 0.05762,
+          "passed": true,
+          "predicted": 0.05818955687413878,
+          "threshold": 4.605170185988091
+        }
+      },
+      "scalar_ratio": {
+        "binomial_pvalue": 0.4361741093774314,
+        "conditional_exact_95": [
+          0.009150244406470226,
+          0.010378441653473517
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 975,
+        "fraction": 0.00975,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 98.99999999999991
+      }
+    },
+    "32": {
+      "inclusive": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009528293825295934,
+            0.010780363529487023
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1014,
+          "fraction": 0.01014,
+          "passed": true,
+          "predictive_pvalue": 0.7539901930591995,
+          "threshold": 4.411840027617353,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.7992814004257516,
+          "conditional_exact_95": [
+            0.009470116774329646,
+            0.010718544973732778
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1008,
+          "fraction": 0.01008,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 4.4174858727903
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.7241032825065157,
+          "conditional_exact_95": [
+            0.007640697181445366,
+            0.008768107872948072
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 819,
+          "fraction": 0.00819,
+          "passed": true,
+          "predicted": 0.008092402632778356,
+          "threshold": 4.605170185988091
+        }
+      },
+      "inclusive_support": {
+        "observed_maximum": 11.290949924727983,
+        "passed": true,
+        "upper_bound": 32
+      },
+      "known": {
+        "binomial_pvalue": 0.9873218386764668,
+        "conditional_exact_95": [
+          0.009382861709031465,
+          0.010625806644252086
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 999,
+        "fraction": 0.00999,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 4.605170185988091
+      },
+      "off_source": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.0092665415064644,
+            0.010502135682990613
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 987,
+          "fraction": 0.00987,
+          "passed": true,
+          "predictive_pvalue": 0.7865713710655157,
+          "threshold": 5.314928345325399,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.8737293913371335,
+          "conditional_exact_95": [
+            0.009441030344868838,
+            0.01068763360287856
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1005,
+          "fraction": 0.01005,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 5.296904295594014
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.6822955516779297,
+          "conditional_exact_95": [
+            0.016579056491874126,
+            0.01820910820627945
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1738,
+          "fraction": 0.01738,
+          "passed": true,
+          "predicted": 0.017557783208236234,
+          "threshold": 4.605170185988091
+        }
+      },
+      "scalar_ratio": {
+        "binomial_pvalue": 0.8988307511870679,
+        "conditional_exact_95": [
+          0.009431335180431785,
+          0.010677329500998815
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 1004,
+        "fraction": 0.01004,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 98.99999999999991
+      }
+    },
+    "128": {
+      "inclusive": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009276233980039007,
+            0.010512442471771995
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 988,
+          "fraction": 0.00988,
+          "passed": true,
+          "predictive_pvalue": 0.8040117016688088,
+          "threshold": 4.570539643100073,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.9873218386764668,
+          "conditional_exact_95": [
+            0.009382861709031465,
+            0.010625806644252086
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 999,
+          "fraction": 0.00999,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 4.558287468230932
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.9870149535814108,
+          "conditional_exact_95": [
+            0.008937094474048925,
+            0.010151607941139413
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 953,
+          "fraction": 0.00953,
+          "passed": true,
+          "predicted": 0.009529019136266133,
+          "threshold": 4.605170185988091
+        }
+      },
+      "inclusive_support": {
+        "observed_maximum": 12.033035829905815,
+        "passed": true,
+        "upper_bound": 128
+      },
+      "known": {
+        "binomial_pvalue": 0.6678884592353225,
+        "conditional_exact_95": [
+          0.009256849193317075,
+          0.010491828734020294
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 986,
+        "fraction": 0.00986,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 4.605170185988091
+      },
+      "off_source": {
+        "empirical_cut": {
+          "beta_binomial_evaluation_count_95": [
+            914,
+            1089
+          ],
+          "calibration_draws": 99999,
+          "calibration_order_rank": 99000,
+          "conditional_exact_95": [
+            0.009315005473796729,
+            0.010553668029808994
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 992,
+          "fraction": 0.00992,
+          "passed": true,
+          "predictive_pvalue": 0.8745799667851657,
+          "threshold": 4.770818443522305,
+          "unconditional_expected_tail": 0.01
+        },
+        "exact_design_cut": {
+          "binomial_pvalue": 0.9240337363410694,
+          "conditional_exact_95": [
+            0.009421640172404303,
+            0.010667025242937873
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1003,
+          "fraction": 0.01003,
+          "passed": true,
+          "predicted": 0.01,
+          "threshold": 4.764204518559019
+        },
+        "known_covariance_cut": {
+          "binomial_pvalue": 0.9412211002261075,
+          "conditional_exact_95": [
+            0.01094553825526413,
+            0.01228301441712049
+          ],
+          "evaluation_draws": 100000,
+          "exceedances": 1160,
+          "fraction": 0.0116,
+          "passed": true,
+          "predicted": 0.011630448105853827,
+          "threshold": 4.605170185988091
+        }
+      },
+      "scalar_ratio": {
+        "binomial_pvalue": 0.455133156054095,
+        "conditional_exact_95": [
+          0.009159934938827899,
+          0.010388750380572164
+        ],
+        "evaluation_draws": 100000,
+        "exceedances": 976,
+        "fraction": 0.00976,
+        "passed": true,
+        "predicted": 0.01,
+        "threshold": 98.99999999999991
+      }
+    }
+  }
+}

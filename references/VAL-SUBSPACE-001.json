@@ -1,0 +1,17 @@
+{
+  "seed": 19940842,
+  "draws_per_field": 60000,
+  "single_trial_fap": 0.01,
+  "minimum_binomial_pvalue": 0.0001,
+  "absolute_tolerance": 1e-11,
+  "lower_factor_real": [[1,0,0,0],[0.3,1,0,0],[0,0.2,1.3,0],[0.1,0,0.4,0.8]],
+  "lower_factor_imag": [[0,0,0,0],[0.4,0,0,0],[0,0.15,0,0],[0.2,0,-0.1,0]],
+  "fixture_whitened_real": [3,1,1,2],
+  "fixture_whitened_imag": [2,-2,1,0],
+  "nuisance_amplitude": 2.0,
+  "signal_amplitude": 1.25,
+  "noise_scale": 1.7,
+  "misspecified_added_mode_variance_factor": 4.0,
+  "one_sided_score_cut": 1.0,
+  "one_sided_score_means": [0.0, 1.0]
+}

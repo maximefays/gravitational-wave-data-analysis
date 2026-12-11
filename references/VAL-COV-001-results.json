@@ -1,0 +1,56 @@
+{
+  "all_passed": true,
+  "checks": {
+    "common_signal": {
+      "estimated_relative_quadrature_error": 8.499867476530198e-13,
+      "kernel_integral": 118.43525281307224,
+      "observed_dimension": 4,
+      "passed": true,
+      "per_detector_count_mass": 6.2831853071795845,
+      "per_detector_count_mass_target": 6.283185307179586,
+      "total_count_mass": 0.9999999999999997
+    },
+    "phase_shifted": {
+      "consistent_first_index_metric": -2.9999999999999987,
+      "dagger_metric": -2.9999999999999987,
+      "latent_metric": -3.0,
+      "passed": true,
+      "spectrum_eigenvalues": [
+        0.26794919243112236,
+        3.7320508075688763
+      ],
+      "transposed_data_metric": 0.9999999999999996
+    },
+    "real_spectrum_control": {
+      "consistent_first_index_metric": -1.0,
+      "dagger_metric": -1.0,
+      "latent_metric": -1.0,
+      "passed": true,
+      "spectrum_eigenvalues": [
+        0.38196601125010515,
+        2.618033988749895
+      ],
+      "transposed_data_metric": -1.0
+    },
+    "zero_signal_control": {
+      "estimated_relative_quadrature_error": 1.4876988529977098e-12,
+      "kernel_integral": 39.47841760435742,
+      "observed_dimension": 4,
+      "passed": true,
+      "per_detector_count_mass": 6.2831853071795845,
+      "per_detector_count_mass_target": 6.283185307179586,
+      "total_count_mass": 0.9999999999999997
+    }
+  },
+  "environment": {
+    "numpy": "2.5.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "python": "3.13.3",
+    "rng": null,
+    "scipy": "1.18.1",
+    "sha256": {
+      "VAL-COV-001.json": "8ad1027edef0ea7b5e8f4fa19a56d20819ca7ff6f35194d8e52be936fba1c6ab",
+      "VAL-COV-001.py": "7c3df989927fcea40aac78645fdc4104beb0e91f67b06741777f0d04ab211b6e"
+    }
+  }
+}

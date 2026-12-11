@@ -1,0 +1,21 @@
+# Three statistics for the same transient
+
+With data \(x\) in the whitened site frame, let \(P\) project onto the tensor response and \(Q=I-P,\ J=\mathrm{diag}(Q_{aa})\). A sky scan evaluates a different projector and delay model at each trial.
+
+| Method | Objective and nuisance treatment | Statistical question | Useful regime and counterexample |
+|---|---|---|---|
+| Profile signal energy \(x^HPx\) | Maximize the Gaussian likelihood over free complex polarizations and retain the improvement over a zero mean | Excess energy in the prespecified signal subspace? Fixed known weights give \(2E_s\sim\chi^2_{2r}\) under proper Gaussian noise. | Targeted bursts. An invertible two-site response also fits unrelated transients. |
+| Null residual \(x^HQx\) | Fit the same amplitudes and inspect energy left outside their span | Inconsistent with a specified response? A matched signal of arbitrary strength has a central residual distribution at fixed sky. | Three or more sites or constrained polarization. Timing and calibration mismatch can reject a strong event. A small residual can arise from ordinary quiet noise. |
+| Relative cancellation \(x^HQx/(x^HJx)\) | Retain physical per-site powers and test cross-site cancellation, often after minimization over sky | Empirical signal versus specified glitch population? The correlated random numerator and denominator require joint calibration. | Prompt glitch follow-up when \(Q\ne0\) and denominator is positive. Coherent environmental events can mimic astrophysical cancellation. |
+
+At fixed whitening, \(E_n+E_s=\|x\|^2\). If the total whitened norm is unchanged between skies, ranking by small residual equals ranking by large profile energy for that same event. When masks or active sites change across trials, even that equality of rankings can fail. The ratio has an extra sky-dependent denominator. Dense whiteners mix the detector basis on which \(J\) relies. None of these three statistics integrates an amplitude prior. Bayesian evidence would require specifying that prior and performing the marginalization.
+
+Per sky and bin for \(D\ge p\), after obtaining the thin basis \(U_r\), the signal projection costs \(O(Dr)\), null energy can be constructed from the remaining basis in \(O(D(D-r))\), and diagonal weights \(1-\sum_{j=1}^r |U_{aj}|^2\) cost \(O(Dr)\). Computing one energy after precomputing the weights is \(O(D)\). Rank and conditioning checks apply at every response change. [Chatterji et al., II.C–D and App. A](https://arxiv.org/abs/gr-qc/0605002v2)
+
+## From pixel scores to candidates
+
+In the 2008 coherent WaveBurst algorithm, each pixel can maximize its likelihood over sky direction for trigger formation. Once pixels are grouped, reconstruction maximizes their summed likelihood at one common direction. In the 2010 X-Pipeline description, clusters are formed in maps for each specified sky position and transform resolution. The choice of event, coherent consistency cuts and background calibration therefore include operations beyond the fixed-sky projector. [Klimenko et al., Eqs. (16)–(18)](https://arxiv.org/abs/0802.3232v2) · [Sutton et al., Sec. III](https://arxiv.org/abs/0908.3665v2)
+
+For a fixed two-pixel set, suppose their gains are (9, 0) at sky A and (0, 4) at sky B. The sum of pixel maxima is 13. A signal required to come from one sky can obtain at most 9. VAL-BURST-CONSTRAINTS-001 constructs these values from projections. The comparison isolates the order of maximization. Each pipeline's detection efficiency would require its event selection, noise background, injection population and a common false-alarm operating point.
+
+BayesWave instead assigns prior distributions to shared and detector-specific transient models and integrates their likelihoods. Even a saturated geometric fit can give different evidence for the two models. In VAL-GLITCH-NOISE-001, a Gaussian-amplitude toy model gives log signal-to-glitch Bayes factors of 1.31 and −6.69 for equal and opposite detector pulses, while an unrestricted two-component fit has zero null energy in both cases. This calculation tests the role of amplitude sharing and prior volume. It does not reproduce the wavelet sampler or its detection performance. [Cornish & Littenberg, §§2–3](https://arxiv.org/abs/1410.3835v3)

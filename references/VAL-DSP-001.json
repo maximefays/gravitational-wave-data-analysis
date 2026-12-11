@@ -1,0 +1,9 @@
+{
+  "seed": 190811170,
+  "records": 4096,
+  "lengths": [127, 128],
+  "sample_rate_hz": 512,
+  "noise_scale_strain_squared_per_hz": 2e-45,
+  "k_test": 12,
+  "tolerance_standard_errors": 6
+}
