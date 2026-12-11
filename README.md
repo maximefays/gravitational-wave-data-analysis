@@ -1,6 +1,15 @@
 # Gravitational-wave data analysis
 
-An offline Agent Skill by Maxime Fays (ULiège) for designing and reviewing gravitational-wave analyses. Version 3.1 includes 18 workflows, 235 scientific concepts and a source-linked glossary. Use it to find a method, check its assumptions and trace a claim to the original paper.
+An offline Agent Skill by Maxime Fays (ULiège) for designing and reviewing gravitational-wave analyses.
+
+## What’s in v3.1
+
+- **235 mathematical, physical and statistical concepts**, including cross-disciplinary work on inverse problems, information theory and machine learning.
+- **18 end-to-end GW analysis workflows** document established practices for detection, sensitivity estimation and noise subtraction.
+- **171 sources with traceable provenance** span 161 publications, two theses and eight documentation records. The bibliography also lists two supplementary releases. [Source records](references/sources.md)
+- A [professional GW glossary](references/methodology/GLOSSARY.md) and [reporting guide](references/methodology/REPORTING.md) cover terminology, units, uncertainty and upper-limit conventions.
+- [Selective offline lookup](scripts/lookup.py) retrieves individual definitions, citations and methods to keep token use low.
+- [Scientific reasoning and reproducibility principles](SKILL.md#scientific-reasoning-and-implementation-principles) guide how to state assumptions, document numerical conventions and report negative results.
 
 ```sh
 npx skills add maximefays/gravitational-wave-data-analysis
@@ -10,7 +19,7 @@ npx skills add maximefays/gravitational-wave-data-analysis
 
 ## Scientific coverage
 
-The library draws on 161 publications. Its 235 concept entries include derivations, assumptions and source locations. Alongside them are 275 relationships that state when one result applies to another, and 31 worked failure cases. [Sources](references/sources.md) · [Relationships](references/relationships.jsonl) · [Failure cases](references/failures.md)
+The concept entries include derivations, assumptions and source locations. Alongside them are 275 relationships that state when one result applies to another, and 31 worked failure cases. [Relationships](references/relationships.jsonl) · [Failure cases](references/failures.md)
 
 | Area | Selected topics in the release |
 |---|---|
