@@ -95,3 +95,5 @@ If Codex does not list the skill after a project install, open Codex in that pro
 ## Citation
 
 When the skill informs a publication, cite the release and the original scientific sources. [Scientific instructions](SKILL.md) · [Attribution and collaboration](ATTRIBUTION.md) · [Citation metadata](CITATION.cff)
+
+This is an independently developed scientific resource based on publicly available literature. It is not an official product of the LIGO–Virgo–KAGRA Collaboration or the Einstein Telescope Collaboration and does not represent their official policies or recommendations.
