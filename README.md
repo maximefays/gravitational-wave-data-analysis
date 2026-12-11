@@ -4,16 +4,21 @@ An offline Agent Skill for gravitational-wave analysis and research by Maxime Fa
 
 ## Installation
 
-Download the packaged asset, [gravitational-wave-data-analysis.zip (v3.1)](https://github.com/maximefays/gravitational-wave-data-analysis/releases/download/v3.1/gravitational-wave-data-analysis.zip). For ChatGPT or Claude, keep the ZIP intact. For a local coding agent, extract it and copy the whole `gravitational-wave-data-analysis` folder, including its references and scripts.
+**For Codex, Claude Code, or GitHub Copilot**, run this in your project directory with Node.js 22.20 or newer:
+
+```sh
+npx skills add maximefays/gravitational-wave-data-analysis
+```
+
+Choose your coding agent when prompted. The default install applies to the current project. Add `-g` to use the skill across projects, or `-a claude-code` to target a specific agent. [Skills CLI installation options](https://github.com/vercel-labs/skills#install-a-skill)
+
+**For ChatGPT or Claude on the web**, download the [v3.1 skill ZIP](https://github.com/maximefays/gravitational-wave-data-analysis/releases/download/v3.1/gravitational-wave-data-analysis.zip) and follow the upload steps below.
 
 ### Codex
 
-For use across your local projects, place the folder in `~/.agents/skills/`. For a single repository, use `.agents/skills/` at the repository root. For example, on macOS or Linux, if the ZIP is in Downloads:
+You can also install the tagged release directly from a Codex conversation. Paste this prompt:
 
-```sh
-mkdir -p ~/.agents/skills
-unzip ~/Downloads/gravitational-wave-data-analysis.zip -d ~/.agents/skills/
-```
+> $skill-installer Install the skill from https://github.com/maximefays/gravitational-wave-data-analysis at tag v3.1. The skill is at the repository root. Use gravitational-wave-data-analysis as its installed name.
 
 In Codex, type `$gravitational-wave-data-analysis` followed by your question. If the skill does not appear in the selector, restart Codex. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills)
 
@@ -29,7 +34,7 @@ In Claude’s sidebar, open **Plugins → Add → Upload plugin** and choose the
 
 ### Claude Code and GitHub Copilot in VS Code
 
-Copy the extracted `gravitational-wave-data-analysis` folder into one of the directories below. For a project install, paths are relative to the repository root. For example, the Claude Code project layout is `.claude/skills/gravitational-wave-data-analysis/SKILL.md`.
+After using the install command above, invoke the skill as shown below. For a manual install, extract the ZIP and copy the whole `gravitational-wave-data-analysis` folder into the personal or project directory for your agent.
 
 | Agent | Personal directory | Project directory | How to use it |
 |---|---|---|---|
